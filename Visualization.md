@@ -8,7 +8,7 @@ LAS/LAZ file format is not capable of saving a large number of point cloud relat
 
 General point cloud visualization tool, without export and edit opportunities. However capable for 2D, 3D and cross-plot visualization based on the different attributes (only las file defined attributes).
 
-![Example of using Fugroviewer](https://drive.google.com/open?id=0B-Wbkv8zYACWY2ppckJzclpRR1U)
+![Example of using Fugroviewer](https://www.dropbox.com/s/bsmgn481dzy6y9q/Screenshot%20from%202017-09-04%2014-23-28.png?dl=0)
 
 - Cloud Compare
 
