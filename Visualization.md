@@ -8,10 +8,10 @@ LAS/LAZ file format is not capable of saving a large number of point cloud relat
 
 General point cloud visualization tool, without export and edit opportunities. However capable for 2D, 3D and cross-plot visualization based on the different attributes (only las file defined attributes).
 
-![Example of using Fugroviewer](https://www.dropbox.com/s/bsmgn481dzy6y9/Screenshot%20from%202017-09-04%2014-23-28.png)
+![]()
 
 - Cloud Compare
 
 It is capable of visualizing several numbers of defined extra attributes (from ASCII txt, csv file) and even random colorization for segmentation result visualization. In this software was implemented a large number of different LiDAR file format like pcd (PCL library), ply, obj (CAD formats), etc. 
 
-![Example of using Cloud Compare](https://drive.google.com/open?id=0B-Wbkv8zYACWUmtCcnJnVFlaeEk)
+![]()
