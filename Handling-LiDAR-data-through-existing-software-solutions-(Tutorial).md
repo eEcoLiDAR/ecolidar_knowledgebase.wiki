@@ -1,1 +1,0 @@
-This tutorial is focusing on to get an overview how to derive additional attributes for LiDAR data using already existed software solutions which can be input for further segmentation/classification tasks within the e-EcoLiDAR project.
