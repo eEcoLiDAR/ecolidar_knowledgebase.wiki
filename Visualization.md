@@ -8,6 +8,10 @@ LAS/LAZ file format is not capable of saving a large number of point cloud relat
 
 General point cloud visualization tool, without export and edit opportunities. However capable for 2D, 3D and cross-plot visualization based on the different attributes (only las file defined attributes).
 
+![](https://drive.google.com/open?id=0B-Wbkv8zYACWY2ppckJzclpRR1U)
+
 - Cloud Compare
 
 It is capable of visualizing several numbers of defined extra attributes (from ASCII txt, csv file) and even random colorization for segmentation result visualization. In this software was implemented a large number of different LiDAR file format like pcd (PCL library), ply, obj (CAD formats), etc. 
+
+![](https://drive.google.com/open?id=0B-Wbkv8zYACWUmtCcnJnVFlaeEk)
