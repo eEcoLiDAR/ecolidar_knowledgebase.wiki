@@ -6,17 +6,25 @@ This section aims to summarize the main LiDAR data handling techniques.
 
 One way to calculate (geometric) features are using a defined neighborhood to calculate additional attributes which represent the environment.  The searching criteria can be a sphere, limited cylinder or unlimited cylinder. The searching criteria are applied on every single point. Within the searching criteria, it is possible for example to derive descriptive statistics value and assigned to each point. This is a computation intensive task. 
 
+![](https://github.com/eEcoLiDAR/existed_softwaresolutions/blob/master/Figures/Screenshot%20from%202017-09-04%2015-27-50.png)
+
 - Calculate normal vectors and eigenvalues
 
 One of the most commonly used point cloud based feature is the determining the normal vectors based on the neighborhood points within a defined radius.  Based on the defined normal vectors eigenvalues can be calculated.
+
+![](https://github.com/eEcoLiDAR/existed_softwaresolutions/blob/master/Figures/Screenshot%20from%202017-09-04%2015-40-00.png)
 
 # Cell based
 
 In the case of cell based features, the statistical value is derived from a grid cell. Interpolation technique is not used, the pixel value is based on the statistical value of points within cells. This is a less computational intensive solution. 
 
+![](https://github.com/eEcoLiDAR/existed_softwaresolutions/blob/master/Figures/Screenshot%20from%202017-09-04%2016-04-09.png)
+
 - Subset of cells
 
-Within the defined cells the features can be calculated assigned o different height layers  (vertical distribution o the point cloud) or can be calculated for voxels which determine the features within equal 3D cubes.  
+Within the defined cells the features can be calculated assigned o different height layers  (vertical distribution o the point cloud) or can be calculated for voxels which determine the features within equal 3D cubes.
+
+![](https://github.com/eEcoLiDAR/existed_softwaresolutions/blob/master/Figures/Screenshot%20from%202017-09-04%2016-19-02.png)  
 
 # Interpolation based
 
