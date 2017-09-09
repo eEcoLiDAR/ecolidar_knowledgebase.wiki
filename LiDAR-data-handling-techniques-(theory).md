@@ -1,1 +1,24 @@
-Welcome to the existed_softwaresolutions wiki!
+This section aims to summarize the main LiDAR data handling techniques.
+
+# # Point neighborhood based
+
+- Point cloud statistics
+
+One way to calculate (geometric) features are using a defined neighborhood to calculate additional attributes which represent the environment.  The searching criteria can be a sphere, limited cylinder or unlimited cylinder. The searching criteria are applied on every single point. Within the searching criteria, it is possible for example to derive descriptive statistics value and assigned to each point. This is a computation intensive task. 
+
+- Calculate normal vectors and eigenvalues
+
+One of the most commonly used point cloud based feature is the determining the normal vectors based on the neighborhood points within a defined radius.  Based on the defined normal vectors eigenvalues can be calculated.
+
+# # Cell based
+
+In the case of cell based features, the statistical value is derived from a grid cell. Interpolation technique is not used, the pixel value is based on the statistical value of points within cells. This is a less computational intensive solution. 
+
+- Subset of cells
+
+Within the defined cells the features can be calculated assigned o different height layers  (vertical distribution o the point cloud) or can be calculated for voxels which determine the features within equal 3D cubes.  
+
+# # Interpolation based
+
+This methodology is commonly used for deriving DTM and DSM. With the interpolation, the empty cells are interpolated based on the neighbours value. For the interpolation two main methdology is existed: the grid based and TIN based.The TIN based approach using every exeisted points to define the triangles. Grid based approach can be defined various interpolation technique which known from geostatistics (nearest neighbor, IDW, kriging, etc.).  
+
