@@ -14,4 +14,4 @@ General point cloud visualization tool, without export and edit opportunities. H
 
 It is capable of visualizing several numbers of defined extra attributes (from ASCII txt, csv file) and even random colorization for segmentation result visualization. In this software was implemented a large number of different LiDAR file format like pcd (PCL library), ply, obj (CAD formats), etc. 
 
-![]()
+![](https://github.com/eEcoLiDAR/existed_softwaresolutions/blob/master/Figures/Screenshot%20from%202017-09-04%2014-33-19.png)
