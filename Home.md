@@ -1,4 +1,4 @@
-In this section, the table summarizes the available useful packages, software which can be useful during LiDAR data processing.
+In this section, the table summarizes the available useful packages, software solutions which can be useful during LiDAR data processing.
 
 - Vegetation analysis
 
