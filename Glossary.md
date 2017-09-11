@@ -1,8 +1,11 @@
 - Different LiDAR platforms
 
 ALS : Airborne Laser Scanning - platform: airplane, helicopter etc.
+
 TLS : Terrestrial Laser Scanning - platform: tripod + reflectors for georeferencing
+
 MLS : Mobile Laser Scanning - platform: mobile vehicle (car)
+
 ULS : UAV-borne  Laser Scanning - platform: UAV (unmanned aerial vehicle (drone))
 
 - ALS measurement configuration
