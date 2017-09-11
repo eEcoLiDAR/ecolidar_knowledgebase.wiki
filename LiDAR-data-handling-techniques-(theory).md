@@ -2,7 +2,7 @@ This section aims to summarize the main LiDAR data handling techniques.
 
 ![](https://github.com/eEcoLiDAR/ALS_tutorial/blob/master/Figures/Screenshot%20from%202017-09-04%2014-10-41.png)
 
-# # Descriptive statistics value
+## Descriptive statistics value
 
 |  Function name | Calculation | Comment | Publication | 
 |  ------ | ------ | ------ | ------ | 
