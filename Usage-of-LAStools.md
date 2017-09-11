@@ -1,10 +1,10 @@
 [LAStools](https://rapidlasso.com/lastools/) is a general LiDAR data processing software. This software is capable of calculating DSM, DTM and nDSM furthermore effectively classify your point clouds into buildings, ground and vegetation points (using Axelsson algorithm). The software only partly free most modules are required licensing. 
 
-# LAStools practical exercises
+# LAStools in practice
 
-A lot of step-by-step tutorial is available on [rapidlasso GmbH homepage](https://rapidlasso.com/category/tutorials/). Here I just show some example code which can directly apply within our project. 
+A lot of step-by-step tutorials is available on [rapidlasso GmbH homepage](https://rapidlasso.com/category/tutorials/). Here I just show some example code which can directly apply within our project. 
 
-I recommend to use LAStools from the command line. The used exe file should be moved your working directory or you should run the program from the LAStools/bin directory and aware of the correct usage of the absolute file paths. The software furthermore can be used under ArcGIS/QGIS his tutorial not getting into this direction. It is also possible to use LAStools from own interface with starting lastoolsview.exe. The each modules parametrization always can be read in more detail in the readme documents.
+I recommend using LAStools from the command line. The used exe file should be moved your working directory or you should run the program from the LAStools/bin directory and aware of the correct usage of the absolute file paths. The software furthermore can be used under ArcGIS/QGIS his tutorial not getting into this direction. It is also possible to use LAStools from own interface with starting lastoolsview.exe. The each modules parametrization always can be read in more detail in the readme documents.
 
 ## Classify your point cloud into ground, vegetation, and buildings!
 
