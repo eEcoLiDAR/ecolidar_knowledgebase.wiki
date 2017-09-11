@@ -1,4 +1,6 @@
-- Different LiDAR platforms
+- Different LiDAR measurement techniques
+
+LiDAR : Light Detection And Ranging
 
 ALS : Airborne Laser Scanning - platform: airplane, helicopter etc.
 
