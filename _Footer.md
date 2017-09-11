@@ -1,1 +1,0 @@
-For this glossary, András Zlinszky teaching materials on Eötvös Loránd University Airborne Laser Scanning course materials were used. 
