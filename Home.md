@@ -43,22 +43,3 @@ In this section, the table summarizes the available useful packages, software so
 |  liblas | free | linux/windows | C++/Python (...) | - | https://www.liblas.org/ | reading las files |  |  |
 |  pdal | free | linux/windows | C++ |  | https://www.pdal.io/ |  |  |  |
 |  pylas | free | linux/windows | Python |  | http://pythonhosted.org/laspy/tutorial.html |  | http://pythonhosted.org/laspy/tutorial.html |  |
-
-- Segmentation
-
-|  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
-|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|  PCL library | free | linux/Windows | C++/Python(partly) | TLS/low cost equipment (kinect) | http://pointclouds.org/ |  |  |  |
-|  PattyAnalitics | free |  |  |  | https://github.com/NLeSC/PattyAnalytics |  |  |  |
-
-- Useful packages (mainly with Python connection)
-
-|  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
-|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|  gdal | free | linux/windows | C++/Python/R (...) | - |  |  |  |  |
-|  ogr | free | linux/windows | C++/Python/R (...) | - |  |  |  |  |
-|  cgal | free | linux/windows | C++ | - | http://www.cgal.org/ |  |  |  |
-|  opencv | free | linux/windows | C++ |  | http://opencv.org/ |  |  |  |
-|  shapely | free | linux/windows | Python |  | https://pypi.python.org/pypi/Shapely |  |  |  |
-|  pyflann | free | linux/windows | Python |  | https://github.com/primetang/pyflann |  | http://www.cs.ubc.ca/~mariusm/uploads/FLANN/manual.pdf |  |
-|  scikit-image | free | linux/windows | Python |  | http://scikit-image.org/ |  |  |  |
