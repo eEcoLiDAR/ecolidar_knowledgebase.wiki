@@ -37,4 +37,5 @@ nDSM: Normalized Digital Surface Model - This model is a normalized surface mode
 
 CHM: Canopy Height Model - Represents the absolute height of canopy above ground like nDSM, however, this term is more commonly used in forestry applications. 
 
-![Schematic view of the DSM, DTM, nDSM (DLR 2013 cf. Mayer 2004) ](http://www.stadtentwicklung.berlin.de/umwelt/umweltatlas/e_abb/ea610_05_230.gif)
+![](http://www.stadtentwicklung.berlin.de/umwelt/umweltatlas/e_abb/ea610_05_230.gif)
+_Fig.1.: Schematic view of the DSM, DTM, nDSM (DLR 2013 cf. Mayer 2004)_
