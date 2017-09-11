@@ -35,14 +35,6 @@ In this section, the table summarizes the available useful packages, software so
 |  TerraScan | not free | windows | interface exist |  |  |  |  |  |
 |  LIS | not free | linux/windows |  |  |  |  |  |  |
 
-- Database management
-
-|  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
-|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|  PostgreSQL | free | linux/windows | SQL | - | https://www.postgresql.org/ |  |  |  |
-|  Oracle | not free |  |  |  |  |  |  |  |
-|  MonetDB |  |  |  |  | https://www.monetdb.org/Home |  |  |  |
-
 - Data handling
 
 |  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
@@ -59,8 +51,7 @@ In this section, the table summarizes the available useful packages, software so
 |  PCL library | free | linux/Windows | C++/Python(partly) | TLS/low cost equipment (kinect) | http://pointclouds.org/ |  |  |  |
 |  PattyAnalitics | free |  |  |  | https://github.com/NLeSC/PattyAnalytics |  |  |  |
 
-- Useful packages
-
+- Useful packages (mainly with Python connection)
 
 |  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
 |  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
