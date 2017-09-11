@@ -1,7 +1,7 @@
 - Vegetation analysis
 
 |  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
-|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+|  ------ | ------ | ------ | ------ | ------ | ------ | ----------------------------- | ------ | ------ |
 |  rLiDAR | free | linux/windows | R | ALS | https://cran.r-project.org/web/packages/rLiDAR/index.html |  |  |  |
 |  lidR | free | linux/windows | R | ALS | https://github.com/Jean-Romain/lidR |  | https://github.com/Jean-Romain/lidR/blob/master/R/lastrees.r | fftwtool install https://support.bioconductor.org/p/88581/ |
 |  itcSegment | free | linux/windows | R | ALS | https://cran.r-project.org/web/packages/itcSegment/index.html |  |  |  |
