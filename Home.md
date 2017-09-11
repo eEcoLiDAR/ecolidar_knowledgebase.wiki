@@ -1,3 +1,5 @@
+In this section, the table summarizes the available useful packages, software which can be useful during LiDAR data processing.
+
 - Vegetation analysis
 
 |  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
@@ -45,7 +47,7 @@
 
 |  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
 |  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|  PCL library | free | linux/Windows | C++/Python(partly) | TLS/low cost equipment (kinect) | http://pointclouds.org/ | The pcl_io library contains classes and functions for reading and writing point cloud data (PCD) files, as well as capturing point clouds from a variety of sensing devices | http://robotica.unileon.es/index.php/PhD-3D-Object-Tracking |  |
+|  PCL library | free | linux/Windows | C++/Python(partly) | TLS/low cost equipment (kinect) | http://pointclouds.org/ | normals calculation, 3D point cloud segmentation techniques, neighborhood feature calculation, filter, registration | http://robotica.unileon.es/index.php/PhD-3D-Object-Tracking |  |
 |  liblas | free | linux/windows | C++/Python (...) | - | https://www.liblas.org/ | reading las files |  |  |
 |  pdal | free | linux/windows | C++ |  | https://www.pdal.io/ |  |  |  |
 |  pylas | free | linux/windows | Python |  | http://pythonhosted.org/laspy/tutorial.html |  | http://pythonhosted.org/laspy/tutorial.html |  |
