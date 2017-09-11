@@ -8,6 +8,18 @@ I recommend to use LAStools from the command line. The used exe file should be m
 
 ## Classify your point cloud into ground, vegetation, and buildings!
 
+"""
+cd C:\LAStools\bin\
+
+set dir=G:\ALS_Workshop\TestData\
+set filename=LiDAR2010_667500_517500_filt.las
+
+lasground_new -i %dir%%filename%.las -o %dir%%filename%_ground.las
+lasheight -i %dir%%filename%_ground.las -o %dir%%filename%_ground_height.las
+lasclassify -i %dir%%filename%_ground_height.las -o %dir%%filename%_ground_height_classify.las
+
+"""
+
 ## Create DTM an DSM an nDSM!
 
 ## Derive canopy related features!
