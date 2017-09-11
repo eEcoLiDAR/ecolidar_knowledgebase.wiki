@@ -1,7 +1,7 @@
 - Vegetation analysis
 
 |  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
-|  ------ | ------ | ------ | ------ | ------ | ------ | ----------------------------- | ------ | ------ |
+|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 |  rLiDAR | free | linux/windows | R | ALS | https://cran.r-project.org/web/packages/rLiDAR/index.html |  |  |  |
 |  lidR | free | linux/windows | R | ALS | https://github.com/Jean-Romain/lidR |  | https://github.com/Jean-Romain/lidR/blob/master/R/lastrees.r | fftwtool install https://support.bioconductor.org/p/88581/ |
 |  itcSegment | free | linux/windows | R | ALS | https://cran.r-project.org/web/packages/itcSegment/index.html |  |  |  |
@@ -44,7 +44,7 @@
 - Data handling
 
 |  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
-|  ------ | ------ | ------ | ------ | ------ | ------ | ----------------------------- | ------ | ------ |
+|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 |  PCL library | free | linux/Windows | C++/Python(partly) | TLS/low cost equipment (kinect) | http://pointclouds.org/ | The pcl_io library contains classes and functions for reading and writing point cloud data (PCD) files, as well as capturing point clouds from a variety of sensing devices | http://robotica.unileon.es/index.php/PhD-3D-Object-Tracking |  |
 |  liblas | free | linux/windows | C++/Python (...) | - | https://www.liblas.org/ | reading las files |  |  |
 |  pdal | free | linux/windows | C++ |  | https://www.pdal.io/ |  |  |  |
