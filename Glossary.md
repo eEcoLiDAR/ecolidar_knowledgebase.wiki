@@ -32,3 +32,5 @@ radiometric calibration
 DSM
 DTM
 nDSM
+
+_For this glossary, András Zlinszky teaching materials in Eötvös Loránd University Airborne Laser Scanning course materials were used._
