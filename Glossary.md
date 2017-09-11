@@ -1,4 +1,4 @@
-- Different LiDAR measurement techniques
+## Different LiDAR measurement techniques
 
 LiDAR: Light Detection And Ranging
 
@@ -10,7 +10,7 @@ MLS: Mobile Laser Scanning - platform: mobile vehicle (car)
 
 ULS: UAV-borne  Laser Scanning - platform: UAV (unmanned aerial vehicle (drone))
 
-- ALS measurement configuration
+## ALS measurement configuration
 
 footprint
 beam divergence
@@ -18,7 +18,7 @@ scan angle
 flight altitude
 pulse repetition frequency
 
-- ALS measurement
+## ALS measurement
 
 FWF
 discrete echo
@@ -27,7 +27,7 @@ first last registered
 point density
 radiometric calibration
 
-- Common derivativeness
+## Common derivativeness
 
 DSM: Digital Surface Model - This model includes objects on it (vegetation, buildings, etc.). 
 
