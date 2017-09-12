@@ -4,23 +4,23 @@ This section aims to summarize the main LiDAR data handling techniques.
 
 ## Descriptive statistics value
 
-|  Function name | Calculation | Comment | Publication | 
-|  ------ | ------ | ------ | ------ | 
-| Minimum |  |  |  |
-| Maximum |  |  |  |
-| Mean |  |  |  |
-| Median |  |  |  |
-| Sum |  |  |  |
-| Number of points |  |  |  |
-| Percentiles |  |  |  |
-| Standard deviation |  |  |  |
-| Variance |  |  |  |
-| Root mean square |  |  |  |
-| Minority |  |  |  |
-| Majority |  |  |  |
-| Skewness |  |  |  |
-| Kurtosis |  |  |  |
-| Coefficient of variation |  |  |  |
+|  Function name | Calculation | Comment |
+|  ------ | ------ | ------ |
+| Minimum |  |  |
+| Maximum |  |  |
+| Mean |  |  |
+| Median |  |  |
+| Sum |  |  |
+| Number of points |  |  |
+| Percentiles |  |  |
+| Standard deviation |  |  |
+| Variance |  |  |
+| Root mean square |  |  |
+| Minority |  |  |
+| Majority |  |  |
+| Skewness |  |  |
+| Kurtosis |  |  |
+| Coefficient of variation |  |  |
 
 # Point neighborhood based
 
