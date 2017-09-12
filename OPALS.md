@@ -7,22 +7,32 @@ In the case, of OPALS is not free to use (just under 1 million points) and it ha
 ## LiDAR preprocessing:
 
 – Full waveform decomposition directly from raw measured data
+
 – Direct and relative georeferencing (global optimization with least squares method for determining the transformation matrix) and data quality report
+
 – Radiometric calibration
+
 – Tiling, cutting, filtering
+
 – Ground and non-ground classification 
 
 ## Feature Calculation possibilities
 
 – Point cloud based (Normal vector + eigenvalues calculation, EchoRatio, Point Statistics in based on different criteria (sphere, cylinder, etc.)) + module which able to handle user defined calculations
+
 – Cell based (statistical descriptor within cells)
+
 – Interpolation based (gridding and grid related features like slope, aspect, sigma)
+
 – Basic imagery processing opportunities (edge detection, morphological, smoothing, openness, user defined calculations, masking)
 
 ## Small OPALS practical exercises
 
 Calculate point cloud related features! (using opalsNomals, opalsEchoRatio, opalsPointStats, opalsAddInfo)
+
 Calculate cells based features! (opalsCell)
+
 Derive DTM and slope, aspect, oppenness related to the DTM, DSM, nDSM  and slope, aspect, oppenness related to the DTM! (opalsRobFilter, opalsGrid,opalsAlgebra)
-Data quality and georeferncing task (opalsQualitz and opalsGeoref via python)
+
+Data quality and georeferncing task (opalsQuality and opalsGeoref via python)
 Radiomeric calibration (opalsRadioCal)
