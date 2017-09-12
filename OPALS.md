@@ -6,15 +6,15 @@ In the case, of OPALS is not free to use (just under 1 million points) and it ha
 
 ## LiDAR preprocessing:
 
-–Full waveform decomposition directly from raw measured data
+* Full waveform decomposition directly from raw measured data
 
-–Direct and relative georeferencing (global optimization with least squares method for determining the transformation matrix) and data quality report
+* Direct and relative georeferencing (global optimization with least squares method for determining the transformation matrix) and data quality report
 
-–Radiometric calibration
+* Radiometric calibration
 
-–Tiling, cutting, filtering
+* Tiling, cutting, filtering
 
-–Ground and non-ground classification 
+* Ground and non-ground classification 
 
 ## Feature Calculation possibilities
 
