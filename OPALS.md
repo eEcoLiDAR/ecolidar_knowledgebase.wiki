@@ -18,13 +18,13 @@ In the case, of OPALS is not free to use (just under 1 million points) and it ha
 
 ## Feature Calculation possibilities
 
-– Point cloud based ([Normal vector + eigenvalues calculation](http://geo.tuwien.ac.at/opals/html/ModuleNormals.html), [EchoRatio](http://geo.tuwien.ac.at/opals/html/ModuleEchoRatio.html), [Point Statistics](http://geo.tuwien.ac.at/opals/html/ModulePointStats.html) in based on different criteria (sphere, cylinder, etc.)) + [module](http://geo.tuwien.ac.at/opals/html/ModuleAddInfo.html) which able to handle user defined calculations
+* Point cloud based ([Normal vector + eigenvalues calculation](http://geo.tuwien.ac.at/opals/html/ModuleNormals.html), [EchoRatio](http://geo.tuwien.ac.at/opals/html/ModuleEchoRatio.html), [Point Statistics](http://geo.tuwien.ac.at/opals/html/ModulePointStats.html) in based on different criteria (sphere, cylinder, etc.)) + [module](http://geo.tuwien.ac.at/opals/html/ModuleAddInfo.html) which able to handle user defined calculations
 
-– [Cell based](http://geo.tuwien.ac.at/opals/html/ModuleCell.html) (statistical descriptor within cells)
+* [Cell based](http://geo.tuwien.ac.at/opals/html/ModuleCell.html) (statistical descriptor within cells)
 
-– [Interpolation based](http://geo.tuwien.ac.at/opals/html/ModuleGrid.html) (gridding and grid related features like slope, aspect, sigma)
+* [Interpolation based](http://geo.tuwien.ac.at/opals/html/ModuleGrid.html) (gridding and grid related features like slope, aspect, sigma)
 
-– Basic imagery processing opportunities (edge detection, morphological, smoothing, openness, user defined calculations, masking)
+* Basic imagery processing opportunities (edge detection, morphological, smoothing, openness, user defined calculations, masking)
 
 ## Small OPALS practical exercises
 
@@ -35,4 +35,3 @@ Calculate cells based features! (opalsCell)
 Derive DTM and slope, aspect, openness related to the DTM, DSM, nDSM  and slope, aspect, oppenness related to the DTM! (opalsRobFilter, opalsGrid,opalsAlgebra)
 
 Data quality and georeferencing task (opalsQuality and opalsGeoref via python)
-Radiomeric calibration (opalsRadioCal)
