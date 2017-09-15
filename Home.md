@@ -2,6 +2,19 @@
 
 This tutorial is focusing on to get an overview how to derive additional attributes for LiDAR data using already existed software solutions which can be input for for further segmentation/classification tasks within [e-EcoLiDAR](https://riojournal.com/articles.php?id=14939) project.
 
+# Outline
+
+* Theory
+[LiDAR data handling techniques](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/LiDAR-data-handling-techniques)
+[Glossary](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Glossary)
+
+* Existed software solutions
+[OPALS](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/OPALS)
+[Usage of LAStools](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Usage-of-LAStools)
+[Usage of GRASS GIS](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Usage-of-GRASS-GIS)
+[Summary and useful packages](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Summary-and-useful-packages)
+[Visualization](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Visualization)
+
 # Installation requirements
 - [FugroViewer](https://www.fugro.com/about-fugro/our-expertise/technology/fugroviewer) 
 - [Cloud Compare](http://www.cloudcompare.org/) 
