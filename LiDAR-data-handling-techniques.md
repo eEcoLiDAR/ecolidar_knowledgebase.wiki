@@ -12,11 +12,11 @@ This section aims to summarize the main LiDAR data handling techniques which com
 
 * Raster based
 
-  * Without interpolation
+  * Without interpolation (statistics)
 
-    * Cell based statistics
+    * Cell based 
 
-    * Subset related statistics
+    * Subset related 
       * Percentiles
       * Voxel
 
