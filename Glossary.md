@@ -4,13 +4,13 @@
 
 _"LiDAR is an active remote sensing technique in the sense that the sensor emits its own light. This contrasts with traditional passive remote sensing techniques, such as satellite imagery and aerial photography, which rely on reflected radiation from the surface originating from the sun. LiDAR instruments emit short-duration laser pulses that illuminate a target and measure its location in three dimensions (x, y, and z). Given that the time the pulse is emitted and received back to the sensor is known, as well as the exact position of the sensor in space (including the roll, pitch, and yaw when on board an aircraft), the distance to the object can be calculated and the vertical distribution of the surface measured. LiDAR sensors emit near-infrared (NIR) light, typically between 900 and 1100 nm. In this wavelength range, vegetation foliage is partly transmissive, allowing the NIR light to pass through the canopy to the ground. With each interaction of the light with the canopy elements, such as foliage, some of the light is returned to the sensor, allowing for a digitisation of the vertical distribution of the canopy tissues." Source: [Davies and Asner, 2014](http://www.sciencedirect.com/science/article/pii/S0169534714002249?via%3Dihub)_
 
-ALS: Airborne Laser Scanning - platform: airplane, helicopter etc.
+**ALS**: Airborne Laser Scanning - platform: airplane, helicopter etc.
 
-TLS: Terrestrial Laser Scanning - platform: tripod + reflectors for georeferencing
+**TLS**: Terrestrial Laser Scanning - platform: tripod + reflectors for georeferencing
 
-MLS: Mobile Laser Scanning - platform: mobile vehicle (car)
+**MLS**: Mobile Laser Scanning - platform: mobile vehicle (car)
 
-ULS: UAV-borne  Laser Scanning - platform: UAV (unmanned aerial vehicle (drone))
+**ULS**: UAV-borne  Laser Scanning - platform: UAV (unmanned aerial vehicle (drone))
 
 ## ALS measurement configuration
 
