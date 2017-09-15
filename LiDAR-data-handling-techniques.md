@@ -1,6 +1,17 @@
-This section aims to summarize the main LiDAR data handling techniques.
+This section aims to summarize the main LiDAR data handling techniques which used .
 
-![](https://github.com/eEcoLiDAR/ALS_tutorial/blob/master/Figures/Screenshot%20from%202017-09-04%2014-10-41.png)
+-Single point based (extra measured attributes (Amplitude))
+-Point neighborhood based
+-Raster based
+ -Without interpolation
+  -Cell based 
+  -Subset related
+    -Percentiles
+    -Voxel
+ -With interpolation
+  -TIN
+  -Other interpolation (IDW, kriging etc.)
+   -Subset related
 
 ## Descriptive statistics value
 
