@@ -18,7 +18,7 @@ This tutorial is focusing on to get an overview how to derive additional attribu
 
 [Usage of GRASS GIS](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Usage-of-GRASS-GIS)
 
-[Summary and useful packages](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Summary-and-useful-packages)
+[Further useful packages](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Summary-and-useful-packages)
 
 [Visualization](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Visualization)
 
