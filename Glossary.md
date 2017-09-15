@@ -31,13 +31,13 @@ radiometric calibration
 
 ## Common derivativeness
 
-DSM: Digital Surface Model - This model includes objects on it (vegetation, buildings, etc.). 
+**DSM**: Digital Surface Model - This model includes objects on it (vegetation, buildings, etc.). 
 
-DTM: Digital Terrain Model - This model is interpolated based on ground points.
+**DTM**: Digital Terrain Model - This model is interpolated based on ground points.
 
-nDSM: Normalized Digital Surface Model - This model is a normalized surface model (nDSM=DSM-DTM). This value represents the absolute object's height above ground. 
+**nDSM**: Normalized Digital Surface Model - This model is a normalized surface model (nDSM=DSM-DTM). This value represents the absolute object's height above ground. 
 
-CHM: Canopy Height Model - Represents the absolute height of canopy above ground like nDSM, however, this term is more commonly used in forestry applications. 
+**CHM**: Canopy Height Model - Represents the absolute height of canopy above ground like nDSM, however, this term is more commonly used in forestry applications. 
 
 ![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-15%2019-02-03.png)
 [Source of the image](https://luxcarta.com/newsletter/archive/3-3/newsletter3-3.html)
