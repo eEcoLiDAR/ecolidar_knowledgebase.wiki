@@ -37,10 +37,10 @@ This section aims to summarize the main LiDAR data handling techniques which com
 
 ## Commonly used derivatives
 
-Descriptive statistics values:
+* Descriptive statistics values:
 Minimum, Maximum, Mean, Median, Sum, Number of points, Percentiles, Deciles, Standard Deviation, Variance, Root mean square, Minority, Majority, Skewness, Kurtosis, Coefficient of variation
 
-Filter criteria:
+* Filter criteria:
 Return number, Number of return (first, last, all echoes)
 
 # Point neighborhood based
