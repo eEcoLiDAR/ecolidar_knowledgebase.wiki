@@ -43,6 +43,8 @@ Minimum, Maximum, Mean, Median, Sum, Number of points, Percentiles, Deciles, Sta
 * Filter criteria:
 Return number, Number of return (first, last, all echoes)
 
+* Feature type: geometric (using only the x,y,z information), radiometric (amplitude, echo width, backscatter cross section, backscattering coefficient, reflectance)
+
 # Point neighborhood based
 
 - Point cloud statistics
