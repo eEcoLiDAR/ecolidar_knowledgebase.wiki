@@ -1,14 +1,20 @@
 This section aims to summarize the main LiDAR data handling techniques which used .
 
-*Single point based (extra measured attributes (Amplitude))
+*Single point based (like amplitude)
+
 *Point neighborhood based
+
 *Raster based
+
   *Without interpolation
+
   -Cell based 
   -Subset related
     -Percentiles
     -Voxel
+
   *With interpolation
+
   -TIN
   -Other interpolation (IDW, kriging etc.)
    -Subset related
