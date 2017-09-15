@@ -22,6 +22,10 @@ This tutorial is focusing on to get an overview how to derive additional attribu
 
 [Visualization](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Visualization)
 
+* Usage of Python (coming soon)
+
+Until then: Chris Lucas tutorial is available for that purpose [here](https://github.com/clucas111/delineating-linear-elements/blob/master/Thesis/Appendices.pdf)
+
 # Installation requirements
 - [FugroViewer](https://www.fugro.com/about-fugro/our-expertise/technology/fugroviewer) 
 - [Cloud Compare](http://www.cloudcompare.org/) 
@@ -30,4 +34,4 @@ If you get the error message “If the Redistributable Packages for Microsoft Vi
 - [LAStools](https://rapidlasso.com/lastools/) – you should download and extract it into a directory
 - [QGIS (with GRASS GIS)](http://www.qgis.org/en/site/)
 - [R](https://cran.r-project.org/) 
-- [Python](https://www.continuum.io/downloads)  – current tutorial not dealing with introducing LiDAR data handling within python because currently Chris Lucas tutorial is available for that purpose [here](https://github.com/clucas111/delineating-linear-elements/blob/master/Thesis/Appendices.pdf)
+- [Python](https://www.continuum.io/downloads) 
