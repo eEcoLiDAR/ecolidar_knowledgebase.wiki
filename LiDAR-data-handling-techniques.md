@@ -1,4 +1,4 @@
-This section aims to summarize the main LiDAR data handling techniques which used .
+This section aims to summarize the main LiDAR data handling techniques which commonly used to calculate of the high variety of different LiDAR metrics.
 
 * Single point based (like amplitude)
 
@@ -16,29 +16,22 @@ This section aims to summarize the main LiDAR data handling techniques which use
 
   * With interpolation
 
-  -TIN
-  -Other interpolation (IDW, kriging etc.)
-   -Subset related
+    * TIN
 
-## Descriptive statistics value
+    * Other interpolation (IDW, kriging etc.)
 
-|  Function name | Calculation | Comment |
-|  ------ | ------ | ------ |
-| Minimum |  |  |
-| Maximum |  |  |
-| Mean |  |  |
-| Median |  |  |
-| Sum |  |  |
-| Number of points |  |  |
-| Percentiles |  |  |
-| Standard deviation |  |  |
-| Variance |  |  |
-| Root mean square |  |  |
-| Minority |  |  |
-| Majority |  |  |
-| Skewness |  |  |
-| Kurtosis |  |  |
-| Coefficient of variation |  |  |
+      * Subset related
+
+        * Percentiles
+
+        * Voxel
+
+* Object based
+
+* Commonly used descriptive statistics values:
+Minimum, Maximum, Mean, Median, Sum, Number of points, Percentiles, Deciles, Standard Deviation, Variance, Root mean square, Minority, Majority, Skewness, Kurtosis, Coefficient of variation
+* Commonly used filter criteria:
+Return number, Number of return (first, last, all echoes)
 
 # Point neighborhood based
 
