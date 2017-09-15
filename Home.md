@@ -5,14 +5,21 @@ This tutorial is focusing on to get an overview how to derive additional attribu
 # Outline
 
 * Theory
+
 [LiDAR data handling techniques](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/LiDAR-data-handling-techniques)
+
 [Glossary](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Glossary)
 
 * Existed software solutions
+
 [OPALS](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/OPALS)
+
 [Usage of LAStools](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Usage-of-LAStools)
+
 [Usage of GRASS GIS](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Usage-of-GRASS-GIS)
+
 [Summary and useful packages](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Summary-and-useful-packages)
+
 [Visualization](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Visualization)
 
 # Installation requirements
