@@ -38,3 +38,6 @@ DTM: Digital Terrain Model - This model is interpolated based on ground points.
 nDSM: Normalized Digital Surface Model - This model is a normalized surface model (nDSM=DSM-DTM). This value represents the absolute object's height above ground. 
 
 CHM: Canopy Height Model - Represents the absolute height of canopy above ground like nDSM, however, this term is more commonly used in forestry applications. 
+
+
+[Source](https://luxcarta.com/newsletter/archive/3-3/newsletter3-3.html)
