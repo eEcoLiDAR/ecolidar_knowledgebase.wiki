@@ -1,26 +1,26 @@
 LiDAR point clouds most commonly saved into [LAS](https://www.asprs.org/committee-general/laser-las-file-format-exchange-activities.html) or more compressed [LAZ](https://rapidlasso.com/) format. That is the ASPRS standard. LAS format contained the following information: 
 
-|  Attribute name | Description | Comment |
-|  ------ | ------ | ------ |
-| X |  |  |
-| Y |  |  |
-| Z |  |  |
-| Intensity |  | Mostly uncorrected |
-| Return Number |  |  |
-| Number of return |  | Given pulse |
-| Classification flag |  |  |
-| Scanner Channel |  |  |
-| Scan direction flag |  |  |
-| Edge of flight line |  |  |
-| Classification |  | based on ASPRS standard |
-| User data |  |  |
-| Scan angle |  |  |
-| Point Source ID |  |  |
-| GPS time |  |  |
-| Red |  | RGB is coming from the fusion of simultaneously measured imagery data |
-| Green |  | RGB is coming from the fusion of simultaneously measured imagery data |
-| Blue |  | RGB is coming from the fusion of simultaneously measured imagery data |
-| NIR |  |  |
+|  Attribute name | Comment |
+|  ------ | ------ |
+| X |  | 
+| Y |  |
+| Z |  |
+| Intensity | Mostly uncorrected |
+| Return Number |  |
+| Number of return | Given pulse |
+| Classification flag |  |
+| Scanner Channel |  |
+| Scan direction flag |  |
+| Edge of flight line |  |
+| Classification | based on ASPRS standard |
+| User data |  |
+| Scan angle |  |
+| Point Source ID |  |
+| GPS time |  |
+| Red | RGB is coming from the fusion of simultaneously measured imagery data |
+| Green | RGB is coming from the fusion of simultaneously measured imagery data |
+| Blue | RGB is coming from the fusion of simultaneously measured imagery data |
+| NIR |  |
 
 LAS/LAZ file format is not capable of saving a large number of point cloud related attributes. 
 
