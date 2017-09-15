@@ -6,9 +6,9 @@ This section aims to summarize the main LiDAR data handling techniques which com
 
 * Point neighborhood based (based on defined searching criteria)
 
-  * Point Cloud statistics 
+  * Point cloud statistics 
 
-  * Normals and related proporties
+  * Normals and related properties
 
 * Raster based
 
@@ -73,5 +73,5 @@ Within the defined cells the features can be calculated assigned o different hei
 
 # Interpolation based
 
-This methodology is commonly used for deriving DTM and DSM. With the interpolation, the empty cells are interpolated based on the neighbours value. For the interpolation two main methdology is existed: the grid based and TIN based.The TIN based approach using every exeisted points to define the triangles. Grid based approach can be defined various interpolation technique which known from geostatistics (nearest neighbor, IDW, kriging, etc.).  
+This methodology is commonly used for deriving DTM and DSM. With the interpolation, the empty cells are interpolated based on the neighbors' value. For the interpolation, two main methodologies exist the grid based and TIN based.The TIN based approach using every existed point to define the triangles. A grid based approach can be defined various interpolation technique which known from geostatistics (nearest neighbor, IDW, kriging, etc.).  
 
