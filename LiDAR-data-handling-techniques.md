@@ -1,4 +1,4 @@
-This section aims to summarize the main LiDAR data handling techniques which commonly used to calculate of the high variety of different LiDAR metrics.
+This section aims to summarize the main LiDAR data handling techniques which commonly used to calculate of the high variety of LiDAR metrics.
 
 * Single point based (like amplitude)
 
