@@ -12,7 +12,7 @@ _"LiDAR is an active remote sensing technique in the sense that the sensor emits
 
 **ULS**: UAV-borne  Laser Scanning - platform: UAV (unmanned aerial vehicle (drone))
 
-## ALS measurement configuration
+## Airborne Laser Scanning
 
 footprint
 beam divergence
@@ -20,12 +20,12 @@ scan angle
 flight altitude
 pulse repetition frequency
 
-## ALS measurement
-
+echo
 FWF
 discrete echo
 single echo
 first last registered
+
 point density
 radiometric calibration
 
