@@ -26,11 +26,11 @@ This section aims to summarize the main LiDAR data handling techniques which com
 
     * Other interpolation (IDW, kriging etc.)
 
-      * Subset related
+    * Subset related
 
-        * Percentiles
+      * Percentiles
 
-        * Voxel
+      * Voxel
 
 * Object based
 
@@ -49,13 +49,13 @@ Return number, Number of return (first, last, all echoes)
 
 - Point cloud statistics
 
-One way to calculate (geometric) features are using a defined neighborhood to calculate additional attributes which represent the environment.  The searching criteria can be a sphere, limited cylinder or unlimited cylinder. The searching criteria are applied on every single point. Within the searching criteria, it is possible for example to derive descriptive statistics value and assigned to each point. This is a computation intensive task. 
+One way to calculate (geometric) features are using a defined neighborhood to calculate additional attributes which represent the environment. The searching criteria can be a sphere, limited cylinder or unlimited cylinder. The searching criteria are applied on every single point. Within the searching criteria, it is possible for example to derive descriptive statistics value and assigned to each point. This is a computation intensive task. 
 
 ![](https://github.com/eEcoLiDAR/existed_softwaresolutions/blob/master/Figures/Screenshot%20from%202017-09-04%2015-27-50.png)
 
 - Calculate normal vectors and eigenvalues
 
-One of the most commonly used point cloud based feature is the determining the normal vectors based on the neighborhood points within a defined radius.  Based on the defined normal vectors eigenvalues can be calculated.
+Point cloud based features are often using normal vectors and normal vector related extra properties. Normal vectors can be calculated and assigned to every point using the neighborhood points within a defined radius. Furthermore, we can also compute eigenvalues and eigenvectors based on the covariance matrix of the points within the neighborhood. Based on the sorted eigenvalues further features can be derived: linearity, planarity, sphericity, anisotropy, eigen-entropy, curvature etc. [Weinmann et al., 2014](https://www.isprs-ann-photogramm-remote-sens-spatial-inf-sci.net/II-3/181/2014/isprsannals-II-3-181-2014.pdf)  
 
 ![](https://github.com/eEcoLiDAR/existed_softwaresolutions/blob/master/Figures/Screenshot%20from%202017-09-04%2015-40-00.png)
 
