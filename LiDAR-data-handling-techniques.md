@@ -2,7 +2,11 @@ This section aims to summarize the main LiDAR data handling techniques which com
 
 * Single point based (like amplitude)
 
-* Point neighborhood based
+* Point neighborhood based (based on defined searching criteria)
+
+  * Point Cloud statistics 
+
+  * Normals and related proporties
 
 * Raster based
 
@@ -28,9 +32,10 @@ This section aims to summarize the main LiDAR data handling techniques which com
 
 * Object based
 
-* Commonly used descriptive statistics values:
+Commonly used descriptive statistics values:
 Minimum, Maximum, Mean, Median, Sum, Number of points, Percentiles, Deciles, Standard Deviation, Variance, Root mean square, Minority, Majority, Skewness, Kurtosis, Coefficient of variation
-* Commonly used filter criteria:
+
+Commonly used filter criteria:
 Return number, Number of return (first, last, all echoes)
 
 # Point neighborhood based
