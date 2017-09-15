@@ -1,1 +1,3 @@
 ... coming soon ...
+
+Until then: [GRASS GIS tutorial](https://grasswiki.osgeo.org/wiki/LIDAR)
