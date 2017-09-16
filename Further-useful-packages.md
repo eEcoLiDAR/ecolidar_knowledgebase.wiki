@@ -2,17 +2,20 @@ In this section, the table summarizes the available useful packages, software so
 
 - General point cloud data processing
 
+Functions: 1. Point cloud visualization and possibilities for adjusting (manual classification, cutting), 2. Feature calculation based on point cloud neighborhood, 3. Raster-based feature extraction, 4. Point Cloud classification (DTM generation), 5. Georeferencing, 6. Segmentation, 7. Radiometric calibration, 8. Feature extraction for vegetation analysis, 9. GIS tool (for example image analysis algorithm (edge detection))
+
 |  Software name | Ideal dataset | Download link | Functions | 
 |  ------ | ------ | ------ | ------ | 
-|  GRASS GIS | ALS | https://grass.osgeo.org/ |  | 
-|  Cloud Compare | TLS/ALS | http://www.danielgm.net/cc/ |  |
-|  LAStools (partly free)| ALS | https://rapidlasso.com/lastools/ |  |
-|  OPALS (not free) | ALS/TLS | http://geo.tuwien.ac.at/opals/html/index.html |  |
-|  LP360 (not free) | ALS | http://www.lp360.com/ |  |
-|  TerraScan (not free) | ALS | https://www.terrasolid.com/products/terrascan_versionhistory.php |  |
-|  SAGA GIS | ALS | http://www.saga-gis.org/en/index.html |  |
-|  LIS (not free) | ALS/TLS | https://www.laserdata.at/ |  |
-|  PCL library | TLS | http://pointclouds.org/ |  |
+|  GRASS GIS | ALS | https://grass.osgeo.org/ | 3,6,9 | 
+|  Cloud Compare | TLS/ALS | http://www.danielgm.net/cc/ | 1,2,5,6 |
+|  LAStools (partly free)| ALS | https://rapidlasso.com/lastools/ | 1,3,4,8 |
+|  OPALS (not free) | ALS/TLS | http://geo.tuwien.ac.at/opals/html/index.html | 2,3,5,7,8,9 |
+|  LP360 (not free) | ALS | http://www.lp360.com/ | 1,3,4 |
+|  TerraScan (not free) | ALS | https://www.terrasolid.com/products/terrascan_versionhistory.php | 1,4,5,8 |
+|  SAGA GIS | ALS | http://www.saga-gis.org/en/index.html | 3,6,9 |
+|  LIS (not free) | ALS/TLS | https://www.laserdata.at/ | 2,4,6,8 |
+|  PCL library | TLS | http://pointclouds.org/ | 2,5,6 |
+|  Global Mapper | ALS | http://www.bluemarblegeo.com/products/global-mapper-lidar.php | 1,2,9 |
 
 - Vegetation analysis
 
