@@ -28,6 +28,8 @@ _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presen
 
 **Point density**: Number of points per area (mostly m2). This is a general information about the LiDAR data quality. Average point density is depending on flight height (altitude) (h [m]), flying speed (v [m/s]), effective pulse frequency [Hz], Scan opening angle [deg]. 
 
+![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-16%2020-08-23.png)
+
 ## Common derivativeness
 
 **DSM**: Digital Surface Model - This model includes objects on it (vegetation, buildings, etc.). 
