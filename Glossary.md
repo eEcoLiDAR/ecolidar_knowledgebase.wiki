@@ -22,6 +22,7 @@ _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presen
 **Discrete Echo LiDAR**: This echo registration technique is more commonly used (99%) during the national-wide ALS campaign. In this case, the waveform is processed onboard and each peak saved as each return (along with intensity).
 
 **Full Wave Form (FWF) LiDAR**: Recording the entire return signal using a sampling interval of ~1ns. This measurement technique allows to analyze the waveform directly and during a Gaussian decomposition process adding extra attributes regarding each echo: (Intensity), Range, Echo width.
+![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-16%2019-38-26.png)
 
 **Intensity**:
 
