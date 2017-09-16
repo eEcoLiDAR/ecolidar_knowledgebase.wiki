@@ -1,6 +1,6 @@
 This section aims to summarize the main LiDAR data handling techniques which commonly used to calculate of the high variety of LiDAR metrics.
 
-## Schematic grouping of LiDAR handling techniques
+## Schematic grouping of LiDAR data handling techniques
 
 * Single point based (like amplitude)
 
