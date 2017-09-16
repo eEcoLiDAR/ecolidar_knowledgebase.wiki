@@ -52,5 +52,5 @@ _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presen
 ![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-15%2019-02-03.png)
 [Source](https://luxcarta.com/newsletter/archive/3-3/newsletter3-3.html)*
 
-## Data processing related terms
+## Data processing related definitions
 **Feature**: Feature is a specific representation of data. The feature can be additional attributes assigned to the original x,y,z dataset, after calculation based on a given neighborhood (for example eigenvalues) or a raster layer consisted statistical derivatives from the point cloud. Different articles named it differently: LiDAR metrics or LiDAR variables etc. 
