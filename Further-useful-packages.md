@@ -13,13 +13,13 @@ In this section, the table summarizes the available useful packages, software so
 
 - Visualization
 
-|  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
-|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|  FugroViewer | free | linux/windows | interface exist | - | https://www.fugro.com/about-fugro/our-expertise/technology/fugroviewer |  |  |  |
-|  Cloud Compare | free | linux/windows | interface exist / C++ | ALS/TLS | http://www.danielgm.net/cc/ |  |  |  |
-|  PCL library | free | linux/Windows | C++/Python(partly) | TLS | http://pointclouds.org/documentation/tutorials/cloud_viewer.php |  |  |  |
-|  potree | free | linux/Windows |  |  | https://github.com/potree/potree |  |  |  |
-|  plas.io | free |  |  | LAS | http://neondataskills.org/lidar-data/online-data-viewer/ |  |  |  |
+|  Software name | Ideal dataset | Download link | Functions | User guide | 
+|  ------ | ------ | ------ | ------ | ------ | 
+|  FugroViewer | - | https://www.fugro.com/about-fugro/our-expertise/technology/fugroviewer |  |  |
+|  Cloud Compare | ALS/TLS | http://www.danielgm.net/cc/ |  |  |
+|  PCL library | TLS | http://pointclouds.org/documentation/tutorials/cloud_viewer.php |  |  |
+|  potree | - | https://github.com/potree/potree |  |  |
+|  plas.io | - | http://neondataskills.org/lidar-data/online-data-viewer/ |  |  |
 
 - General point cloud data processing
 
