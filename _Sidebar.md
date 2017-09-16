@@ -18,6 +18,8 @@
 
 [Visualization](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Visualization)
 
+[Summary](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Summary)
+
 ## Usage of Python (coming soon)
 
 Until then: [Chris Lucas tutorial](https://github.com/clucas111/delineating-linear-elements/blob/master/Thesis/Appendices.pdf)
