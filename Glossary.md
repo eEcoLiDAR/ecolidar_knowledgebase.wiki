@@ -41,3 +41,6 @@ radiometric calibration
 
 ![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-15%2019-02-03.png)
 *Figure: Illustration of DSM and DTM [Source](https://luxcarta.com/newsletter/archive/3-3/newsletter3-3.html)*
+
+## Definitions during data processing
+**Feature** : 
