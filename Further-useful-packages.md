@@ -3,7 +3,7 @@ In this section, the table summarizes the available useful packages, software so
 - Vegetation analysis
 
 |  Software name | Ideal dataset | Download link | Functions | User guide | 
-|  ------ | ------ | ------ | ------ | ------ | ------ | 
+|  ------ | ------ | ------ | ------ | ------ | 
 |  rLiDAR | ALS | https://cran.r-project.org/web/packages/rLiDAR/index.html |  |  |
 |  lidR | ALS | https://github.com/Jean-Romain/lidR |  | https://github.com/Jean-Romain/lidR/blob/master/R/lastrees.r | 
 |  itcSegment | ALS | https://cran.r-project.org/web/packages/itcSegment/index.html |  |  |
