@@ -34,19 +34,12 @@ In this section, the table summarizes the available useful packages, software so
 
 ## Visualization
 
-|  Software name | Ideal dataset | Download link | Functions | User guide | 
-|  ------ | ------ | ------ | ------ | ------ | 
-|  FugroViewer | - | https://www.fugro.com/about-fugro/our-expertise/technology/fugroviewer |  |  |
-|  Cloud Compare | ALS/TLS | http://www.danielgm.net/cc/ |  |  |
-|  PCL library | TLS | http://pointclouds.org/documentation/tutorials/cloud_viewer.php |  |  |
-|  potree | - | https://github.com/potree/potree |  |  |
-|  plas.io | - | http://neondataskills.org/lidar-data/online-data-viewer/ |  |  |
+**Functions**:1. import las/laz, 2. colorization by user-defined attributes, 3. export opportunities, 4. web visualization
 
-## Data I/O
-
-|  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
-|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|  PCL library | free | linux/Windows | C++/Python(partly) | TLS/low cost equipment (kinect) | http://pointclouds.org/ | pcd fileformat, kdtree/octree data handling | http://robotica.unileon.es/index.php/PhD-3D-Object-Tracking |  |
-|  liblas | free | linux/windows | C++/Python (...) | - | https://www.liblas.org/ | reading las files |  |  |
-|  pdal | free | linux/windows | C++ |  | https://www.pdal.io/ |  |  |  |
-|  pylas | free | linux/windows | Python |  | http://pythonhosted.org/laspy/tutorial.html |  | http://pythonhosted.org/laspy/tutorial.html |  |
+|  Software name | Ideal dataset | Download link | Functions | 
+|  ------ | ------ | ------ | ------ |
+|  FugroViewer | - | https://www.fugro.com/about-fugro/our-expertise/technology/fugroviewer | 1 |
+|  Cloud Compare | ALS/TLS | http://www.danielgm.net/cc/ | 1,2,3 |
+|  PCL library | TLS | http://pointclouds.org/documentation/tutorials/cloud_viewer.php | 2 |
+|  potree | - | https://github.com/potree/potree | 4 |
+|  plas.io | - | http://neondataskills.org/lidar-data/online-data-viewer/ | 1,4 |
