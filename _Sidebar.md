@@ -8,6 +8,8 @@
 
 ## Existed software solutions
 
+[Overview](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Overview)
+
 [OPALS](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/OPALS)
 
 [Usage of LAStools](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Usage-of-LAStools)
@@ -15,8 +17,6 @@
 [Usage of GRASS GIS](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Usage-of-GRASS-GIS)
 
 [Visualization](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Visualization)
-
-[Further useful packages](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Further-useful-packages)
 
 ## Usage of Python (coming soon)
 
