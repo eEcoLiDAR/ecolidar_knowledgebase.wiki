@@ -1,5 +1,19 @@
 In this section, the table summarizes the available useful packages, software solutions which can be useful during LiDAR data processing.
 
+- General point cloud data processing
+
+|  Software name | Ideal dataset | Download link | Functions | 
+|  ------ | ------ | ------ | ------ | 
+|  GRASS GIS | ALS | https://grass.osgeo.org/ |  | 
+|  Cloud Compare | TLS/ALS | http://www.danielgm.net/cc/ |  |
+|  LAStools (partly free) | ALS | https://rapidlasso.com/lastools/ |  |
+|  OPALS (not free) | ALS/TLS | http://geo.tuwien.ac.at/opals/html/index.html |  |
+|  LP360 (not free) | ALS | http://www.lp360.com/ |  |
+|  TerraScan (not free) | ALS | https://www.terrasolid.com/products/terrascan_versionhistory.php |  |
+|  SAGA GIS | ALS | http://www.saga-gis.org/en/index.html |  |
+|  LIS (not free) | ALS/TLS | https://www.laserdata.at/ |  |
+|  PCL library | TLS | http://pointclouds.org/ |  |
+
 - Vegetation analysis
 
 |  Software name | Ideal dataset | Download link | Functions | User guide | 
@@ -21,20 +35,7 @@ In this section, the table summarizes the available useful packages, software so
 |  potree | - | https://github.com/potree/potree |  |  |
 |  plas.io | - | http://neondataskills.org/lidar-data/online-data-viewer/ |  |  |
 
-- General point cloud data processing
-
-|  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
-|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|  SAGA GIS | free | linux/windows |  | ALS | http://www.saga-gis.org/en/index.html |  |  |  |
-|  GRASS GIS | free | linux/windows |  | ALS | https://grass.osgeo.org/ |  |  |  |
-|  Cloud Compare | free | linux/windows | interface exist / C++ | ALS/TLS | http://www.danielgm.net/cc/ |  |  |  |
-|  LAStools | not free | windows | interface exist / command line (batch) | ALS | https://rapidlasso.com/lastools/ |  |  |  |
-|  OPALS | not free | windows | command line (batch) + Python/C++ | ALS/TLS | http://geo.tuwien.ac.at/opals/html/index.html |  |  |  |
-|  LP360 | not free | windows | interface exist |  |  |  |  |  |
-|  TerraScan | not free | windows | interface exist |  |  |  |  |  |
-|  LIS | not free | linux/windows |  |  |  |  |  |  |
-
-- Data handling
+- Data I/O
 
 |  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
 |  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
@@ -42,15 +43,3 @@ In this section, the table summarizes the available useful packages, software so
 |  liblas | free | linux/windows | C++/Python (...) | - | https://www.liblas.org/ | reading las files |  |  |
 |  pdal | free | linux/windows | C++ |  | https://www.pdal.io/ |  |  |  |
 |  pylas | free | linux/windows | Python |  | http://pythonhosted.org/laspy/tutorial.html |  | http://pythonhosted.org/laspy/tutorial.html |  |
-
-- Useful packages (mainly with Python connection)
-
-|  Software name | System | Programming language | Download link | User guide | Installation |
-|  ------ | ------ | ------ | ------ | ------ | ------ | 
-|  gdal | linux/windows | C++/Python/R (...) |  |  |  |
-|  ogr | linux/windows | C++/Python/R (...) |  |  |  | 
-|  cgal | linux/windows | C++ | http://www.cgal.org/ |  |  |
-|  opencv | linux/windows | C++ | http://opencv.org/ |  |  |
-|  shapely | linux/windows | Python | https://pypi.python.org/pypi/Shapely |  |  |
-|  pyflann | linux/windows | Python | https://github.com/primetang/pyflann | http://www.cs.ubc.ca/~mariusm/uploads/FLANN/manual.pdf |  |
-|  scikit-image | linux/windows | Python | http://scikit-image.org/ |  |  |
