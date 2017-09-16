@@ -17,7 +17,8 @@ _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presen
 
 **Discrete Echo LiDAR**: This echo registration technique is more commonly used (99%) during the national-wide ALS campaign. In this case, the waveform is processed onboard and each peak saved as each return (along with intensity).
 
-**Full Wave Form (FWF) LiDAR**: Recording the entire return signal using a sampling interval of ~1ns. This measurement technique allows to analyze the waveform directly and during a Gaussian decomposition process adding extra attributes regarding each echo: (Intensity), Range, Echo width.
+**Full Wave Form (FWF) LiDAR**: Recording the entire return signal using a sampling interval of ~1ns. This measurement technique allows to analyze the waveform directly and during a Gaussian decomposition process adding extra attributes regarding each echo: (Intensity), Range, Echo width. This measurement technique is producing up to 15 echoes (!) very useful attribute for vegetation structure analysis. 
+
 ![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-16%2019-38-26.png)
 
 **Intensity**:
@@ -29,6 +30,10 @@ _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presen
 **Point density**: Number of points per area (mostly m2). This is a general information about the LiDAR data quality. Average point density is depending on flight height (altitude) (h [m]), flying speed (v [m/s]), effective pulse frequency [Hz], Scan opening angle [deg]. 
 
 ![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-16%2020-08-23.png)
+
+**Scanning mechanism**: this parameter causing different sampling pattern. Most used ones: rotating mirror, oscillating mirror, Fiber scanner, Nutating mirror.
+
+**Multi-Sensor System**: Airborne Laser Scanning uses 3 different component during the measurement: laser scanner, GNSS receiver (measures position of the platform), INS (Inertial Navigation System measures rotation of the plattform).
 
 ## Common derivativeness
 
