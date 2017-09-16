@@ -1,4 +1,4 @@
-## Different LiDAR measurement techniques
+## LiDAR
 
 **LiDAR**: Light Detection And Ranging
 
