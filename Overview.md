@@ -43,3 +43,5 @@ In this section, the table summarizes the available useful packages, software so
 |  PCL library | TLS | http://pointclouds.org/documentation/tutorials/cloud_viewer.php | 2 |
 |  potree | - | https://github.com/potree/potree | 4 |
 |  plas.io | - | http://neondataskills.org/lidar-data/online-data-viewer/ | 1,4 |
+
+## Point cloud storage (coming soon)
