@@ -13,21 +13,17 @@ _"LiDAR is an active remote sensing technique in the sense that the sensor emits
 **ULS**: UAV-borne  Laser Scanning - platform: UAV (unmanned aerial vehicle (drone))
 
 ## Airborne Laser Scanning
+_This section based on [Milutin Milenković (TUWien) NEWFOR summer school presentation](http://www.newfor.net/summer-school-program/)_
 
-footprint
-beam divergence
-scan angle
-flight altitude
-pulse repetition frequency
+**Pulse Repetition Rate** or **Pulse Repetition Frequency**: number of emitted pulses per second (typical values in ALS: 10 – 400 kHz)
 
-echo
-FWF
-discrete echo
-single echo
-first last registered
+**Footprint**:
 
-point density
-radiometric calibration
+**Discrete Echo LiDAR**: This echo registration technique is more commonly used (99%) during the national-wide ALS campaign. In this case, the waveform is processed onboard and each peak saved as each return (along with intensity).
+
+**Full Wave Form (FWF) LiDAR**: Recording the entire return signal using a sampling interval of ~1ns. This measurement technique allows to analyze the waveform directly and during a Gaussian decomposition process adding extra attributes regarding each echo: (Intensity), Range, Echo width.
+
+**Intensity**:
 
 ## Common derivativeness
 
@@ -43,4 +39,4 @@ radiometric calibration
 *Figure: Illustration of DSM and DTM [Source](https://luxcarta.com/newsletter/archive/3-3/newsletter3-3.html)*
 
 ## Data processing related terms
-**Feature**: Feature is a specific representation of data. Feature can be additional attributes assigned to the original x,y,z dataset, after calculation based on a given neighborhood (for example: eigenvalues) or a raster layer consisted statistical derivatives from the point cloud. Different articles named it differently: LiDAR metrics or LiDAR derivatives. 
+**Feature**: Feature is a specific representation of data. Feature can be additional attributes assigned to the original x,y,z dataset, after calculation based on a given neighborhood (for example eigenvalues) or a raster layer consisted statistical derivatives from the point cloud. Different articles named it differently: LiDAR metrics or LiDAR derivatives etc. 
