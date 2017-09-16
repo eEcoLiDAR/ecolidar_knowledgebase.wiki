@@ -15,18 +15,22 @@ In this section, the table summarizes the available useful packages, software so
 |  SAGA GIS | ALS | http://www.saga-gis.org/en/index.html | 3,6,9 |
 |  LIS (not free) | ALS/TLS | https://www.laserdata.at/ | 2,4,6,8 |
 |  PCL library | TLS | http://pointclouds.org/ | 2,5,6 |
-|  Global Mapper | ALS | http://www.bluemarblegeo.com/products/global-mapper-lidar.php | 1,2,9 |
+|  Global Mapper (not free) | ALS | http://www.bluemarblegeo.com/products/global-mapper-lidar.php | 1,2,9 |
 
 ## Vegetation analysis
 
-|  Software name | Ideal dataset | Download link | Functions | User guide | 
-|  ------ | ------ | ------ | ------ | ------ | 
-|  rLiDAR | ALS | https://cran.r-project.org/web/packages/rLiDAR/index.html |  |  |
-|  lidR | ALS | https://github.com/Jean-Romain/lidR |  | https://github.com/Jean-Romain/lidR/blob/master/R/lastrees.r | 
-|  itcSegment | ALS | https://cran.r-project.org/web/packages/itcSegment/index.html |  |  |
-|  FUSION | ALS | http://forsys.cfr.washington.edu/fusion/fusionlatest.html |  |  |
-|  Computree | TLS | http://computree.onf.fr/?lang=en |  |  |
-|  3DForest | TLS | http://www.3dforest.eu/ |  |  |
+**Functions**: 1. nDSM, 2. typical LiDAR metrics for forestry (raster-based), 3. single tree delineation + mapping (object-based), 4. crown related metrics, 5. manual adjusting possibilities, 6. stem determination, 7. classify forested areas, 8. the capability of processing a large amount of point cloud
+
+|  Software name | Ideal dataset | Download link | Functions |
+|  ------ | ------ | ------ | ------ |
+|  rLiDAR | ALS | https://cran.r-project.org/web/packages/rLiDAR/index.html | 1,2,3,4 |
+|  lidR | ALS | https://github.com/Jean-Romain/lidR | 1,2,3,4 | 
+|  itcSegment | ALS | https://cran.r-project.org/web/packages/itcSegment/index.html | 1,2,3,4 |
+|  FUSION | ALS | http://forsys.cfr.washington.edu/fusion/fusionlatest.html | 1,2,3,5,8 |
+|  Computree | TLS | http://computree.onf.fr/?lang=en | 3,4,5,6 |
+|  3DForest | TLS | http://www.3dforest.eu/ | 3,4,5,6 |
+|  LAStools (partly free)| ALS | https://rapidlasso.com/lastools/ | 1,2,7,8 |
+|  OPALS (not free) | ALS/TLS | http://geo.tuwien.ac.at/opals/html/index.html | 1,2,6,7,8 |
 
 ## Visualization
 
