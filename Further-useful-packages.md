@@ -6,7 +6,7 @@ In this section, the table summarizes the available useful packages, software so
 |  ------ | ------ | ------ | ------ | 
 |  GRASS GIS | ALS | https://grass.osgeo.org/ |  | 
 |  Cloud Compare | TLS/ALS | http://www.danielgm.net/cc/ |  |
-|  LAStools (partly free) | ALS | https://rapidlasso.com/lastools/ |  |
+|  LAStools (partly free)| ALS | https://rapidlasso.com/lastools/ |  |
 |  OPALS (not free) | ALS/TLS | http://geo.tuwien.ac.at/opals/html/index.html |  |
 |  LP360 (not free) | ALS | http://www.lp360.com/ |  |
 |  TerraScan (not free) | ALS | https://www.terrasolid.com/products/terrascan_versionhistory.php |  |
