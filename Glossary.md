@@ -15,7 +15,7 @@ _"LiDAR is an active remote sensing technique in the sense that the sensor emits
 ## Airborne Laser Scanning
 _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presentation](http://www.newfor.net/summer-school-program/)_
 
-**Discrete Echo LiDAR**: This echo registration technique is more commonly used (99%) during the national-wide ALS campaign. In this case, the waveform is processed onboard and each peak saved as each return (along with intensity).
+**Discrete Echo LiDAR**: This echo registration technique is more commonly used during the national-wide ALS campaign. In this case, the waveform is processed onboard and each peak saved as each return (along with intensity). This measurement technique produces mostly 4 number of returns. 
 
 **Full Wave Form (FWF) LiDAR**: Recording the entire return signal using a sampling interval of ~1ns. This measurement technique allows to analyze the waveform directly and during a Gaussian decomposition process adding extra attributes regarding each echo: (Intensity), Range, Echo width. This measurement technique is producing up to 15 echoes (!) very useful attribute for vegetation structure analysis. 
 
