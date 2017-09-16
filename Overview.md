@@ -1,6 +1,6 @@
 In this section, the table summarizes the available useful packages, software solutions which can be useful during LiDAR data processing.
 
-- General point cloud data processing
+## General point cloud data processing
 
 **Functions**: 1. Point cloud visualization and possibilities for adjusting (manual classification, cutting), 2. Feature calculation based on point cloud neighborhood, 3. Raster-based feature extraction, 4. Point Cloud classification (DTM generation), 5. Georeferencing, 6. Segmentation, 7. Radiometric calibration, 8. Feature extraction for vegetation analysis, 9. GIS tool (for example image analysis algorithm (edge detection))
 
@@ -17,7 +17,7 @@ In this section, the table summarizes the available useful packages, software so
 |  PCL library | TLS | http://pointclouds.org/ | 2,5,6 |
 |  Global Mapper | ALS | http://www.bluemarblegeo.com/products/global-mapper-lidar.php | 1,2,9 |
 
-- Vegetation analysis
+## Vegetation analysis
 
 |  Software name | Ideal dataset | Download link | Functions | User guide | 
 |  ------ | ------ | ------ | ------ | ------ | 
@@ -28,7 +28,7 @@ In this section, the table summarizes the available useful packages, software so
 |  Computree | TLS | http://computree.onf.fr/?lang=en |  |  |
 |  3DForest | TLS | http://www.3dforest.eu/ |  |  |
 
-- Visualization
+## Visualization
 
 |  Software name | Ideal dataset | Download link | Functions | User guide | 
 |  ------ | ------ | ------ | ------ | ------ | 
@@ -38,7 +38,7 @@ In this section, the table summarizes the available useful packages, software so
 |  potree | - | https://github.com/potree/potree |  |  |
 |  plas.io | - | http://neondataskills.org/lidar-data/online-data-viewer/ |  |  |
 
-- Data I/O
+## Data I/O
 
 |  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
 |  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
