@@ -21,13 +21,13 @@ _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presen
 
 ![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-16%2019-38-26.png)
 
-**Echo**:"Temporally connected part of the whole backscattered laser power that was detected by the receiver and that can be allocated to a certain reflecting surface element." [OPALS Glossary](http://geo.tuwien.ac.at/opals/html/ref_glossary.html)
+**Echo**: "Temporally connected part of the whole backscattered laser power that was detected by the receiver and that can be allocated to a certain reflecting surface element." [OPALS Glossary](http://geo.tuwien.ac.at/opals/html/ref_glossary.html)
 
 **Intensity**: Return strength of the laser pulse that generated the point. Intensity is depending on view angle, distance to the sensor, angle of the target to incoming/outgoing beam. This is why radiometric calibration is required before the usage of intensity attribute.
 
 **Pulse Repetition Rate** or **Pulse Repetition Frequency**: number of emitted pulses per second (typical values in ALS: 10 – 400 kHz)
 
-**Footprint**: "Illuminated area(s) of the divergence of the laser beam." [OPALS Glossary](http://geo.tuwien.ac.at/opals/html/ref_glossary.html). It exists small-footprint () and large footprint laser scanning (). 
+**Footprint**: "Illuminated area(s) of the divergence of the laser beam." [OPALS Glossary](http://geo.tuwien.ac.at/opals/html/ref_glossary.html). It exists small-footprint and large footprint laser scanning. 
 
 **Beam divergence**: "(Whole) Angle of the widening of the laser beam. Due to the typically varying energy distribution within the laser beam, the angle is limited to the region where the energy decrease from the maximum follows the ratio of 1/e^2."[OPALS Glossary](http://geo.tuwien.ac.at/opals/html/ref_glossary.html)
 
