@@ -59,9 +59,11 @@ Point cloud based features are often using normal vectors and normal vector rela
 
 ![](https://github.com/eEcoLiDAR/existed_softwaresolutions/blob/master/Figures/Screenshot%20from%202017-09-04%2015-40-00.png)
 
-# Cell based
+# Raster based
 
-In the case of cell based features, the statistical value is derived from a grid cell. Interpolation technique is not used, the pixel value is based on the statistical value of points within cells. This is a less computational intensive solution. 
+## Without interpolation
+
+In the case of cell-based features, the statistical value is derived from a grid cell. Interpolation technique is not used, the pixel value is based on the statistical value of points within cells. This is a less computational intensive solution. 
 
 ![](https://github.com/eEcoLiDAR/existed_softwaresolutions/blob/master/Figures/Screenshot%20from%202017-09-04%2016-04-09.png)
 
@@ -71,7 +73,7 @@ Within the defined cells the features can be calculated assigned o different hei
 
 ![](https://github.com/eEcoLiDAR/existed_softwaresolutions/blob/master/Figures/Screenshot%20from%202017-09-04%2016-19-02.png)  
 
-# Interpolation based
+## Interpolation based
 
-This methodology is commonly used for deriving DTM and DSM. With the interpolation, the empty cells are interpolated based on the neighbors' value. For the interpolation, two main methodologies exist the grid based and TIN based.The TIN based approach using every existed point to define the triangles. A grid based approach can be defined various interpolation technique which known from geostatistics (nearest neighbor, IDW, kriging, etc.).  
+This methodology is commonly used for deriving DTM and DSM. With the interpolation, the empty cells are interpolated based on the neighbors' value. For the interpolation, two main methodologies exist the grid-based and TIN based.The TIN based approach using every existed point to define the triangles. A grid-based approach can be defined various interpolation technique which known from geostatistics (nearest neighbor, IDW, kriging, etc.).  
 
