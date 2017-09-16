@@ -15,16 +15,18 @@ _"LiDAR is an active remote sensing technique in the sense that the sensor emits
 ## Airborne Laser Scanning
 _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presentation](http://www.newfor.net/summer-school-program/)_
 
-**Pulse Repetition Rate** or **Pulse Repetition Frequency**: number of emitted pulses per second (typical values in ALS: 10 – 400 kHz)
-
-**Footprint**:
-
 **Discrete Echo LiDAR**: This echo registration technique is more commonly used (99%) during the national-wide ALS campaign. In this case, the waveform is processed onboard and each peak saved as each return (along with intensity).
 
 **Full Wave Form (FWF) LiDAR**: Recording the entire return signal using a sampling interval of ~1ns. This measurement technique allows to analyze the waveform directly and during a Gaussian decomposition process adding extra attributes regarding each echo: (Intensity), Range, Echo width.
 ![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-16%2019-38-26.png)
 
 **Intensity**:
+
+**Pulse Repetition Rate** or **Pulse Repetition Frequency**: number of emitted pulses per second (typical values in ALS: 10 – 400 kHz)
+
+**Footprint**:
+
+**Point density**: Number of points per area (mostly m2). This is a general information about the LiDAR data quality. Average point density is depending on flight height (altitude) (h [m]), flying speed (v [m/s]), effective pulse frequency [Hz], Scan opening angle [deg]. 
 
 ## Common derivativeness
 
