@@ -21,11 +21,15 @@ _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presen
 
 ![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-16%2019-38-26.png)
 
-**Intensity**:
+**Echo**:"Temporally connected part of the whole backscattered laser power that was detected by the receiver and that can be allocated to a certain reflecting surface element." [OPALS Glossary](http://geo.tuwien.ac.at/opals/html/ref_glossary.html)
+
+**Intensity**: Return strength of the laser pulse that generated the point. Intensity is depending on view angle, distance to the sensor, angle of the target to incoming/outgoing beam. This is why radiometric calibration is required before the usage of intensity attribute.
 
 **Pulse Repetition Rate** or **Pulse Repetition Frequency**: number of emitted pulses per second (typical values in ALS: 10 – 400 kHz)
 
-**Footprint**:
+**Footprint**: "Illuminated area(s) of the divergence of the laser beam." [OPALS Glossary](http://geo.tuwien.ac.at/opals/html/ref_glossary.html). It exists small-footprint () and large footprint laser scanning (). 
+
+**Beam divergence**: "(Whole) Angle of the widening of the laser beam. Due to the typically varying energy distribution within the laser beam, the angle is limited to the region where the energy decrease from the maximum follows the ratio of 1/e^2."[OPALS Glossary](http://geo.tuwien.ac.at/opals/html/ref_glossary.html)
 
 **Point density**: Number of points per area (mostly m2). This is a general information about the LiDAR data quality. Average point density is depending on flight height (altitude) (h [m]), flying speed (v [m/s]), effective pulse frequency [Hz], Scan opening angle [deg]. 
 
@@ -33,7 +37,7 @@ _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presen
 
 **Scanning mechanism**: this parameter causing different sampling pattern. Most used ones: rotating mirror, oscillating mirror, Fiber scanner, Nutating mirror.
 
-**Multi-Sensor System**: Airborne Laser Scanning uses 3 different component during the measurement: laser scanner, GNSS receiver (measures position of the platform), INS (Inertial Navigation System measures rotation of the plattform).
+**Multi-Sensor System**: Airborne Laser Scanning uses 3 different component during the measurement: laser scanner, GNSS receiver (measures position of the platform), INS (Inertial Navigation System measures a rotation of the platform).
 
 ## Common derivativeness
 
@@ -49,4 +53,4 @@ _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presen
 [Source](https://luxcarta.com/newsletter/archive/3-3/newsletter3-3.html)*
 
 ## Data processing related terms
-**Feature**: Feature is a specific representation of data. Feature can be additional attributes assigned to the original x,y,z dataset, after calculation based on a given neighborhood (for example eigenvalues) or a raster layer consisted statistical derivatives from the point cloud. Different articles named it differently: LiDAR metrics or LiDAR variables etc. 
+**Feature**: Feature is a specific representation of data. The feature can be additional attributes assigned to the original x,y,z dataset, after calculation based on a given neighborhood (for example eigenvalues) or a raster layer consisted statistical derivatives from the point cloud. Different articles named it differently: LiDAR metrics or LiDAR variables etc. 
