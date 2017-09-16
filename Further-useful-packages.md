@@ -2,15 +2,14 @@ In this section, the table summarizes the available useful packages, software so
 
 - Vegetation analysis
 
-|  Software name | Licence | System | Programming language | Ideal dataset | Download link | Functions | User guide | Installation |
-|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|  rLiDAR | free | linux/windows | R | ALS | https://cran.r-project.org/web/packages/rLiDAR/index.html |  |  |  |
-|  lidR | free | linux/windows | R | ALS | https://github.com/Jean-Romain/lidR |  | https://github.com/Jean-Romain/lidR/blob/master/R/lastrees.r | fftwtool install https://support.bioconductor.org/p/88581/ |
-|  itcSegment | free | linux/windows | R | ALS | https://cran.r-project.org/web/packages/itcSegment/index.html |  |  |  |
-|  FUSION | free | windows | interface exist | ALS | http://forsys.cfr.washington.edu/fusion/fusionlatest.html |  |  |  |
-|  Computree | free | linux/windows | interface exist | TLS | http://computree.onf.fr/?lang=en |  |  |  |
-|  3DForest | free | windows | interface exist | TLS | http://www.3dforest.eu/ |  |  |  |
-|  LiForest |  |  |  |  | http://greenvalleyintl.com/software/liforest/ |  |  |  |
+|  Software name | Ideal dataset | Download link | Functions | User guide | 
+|  ------ | ------ | ------ | ------ | ------ | ------ | 
+|  rLiDAR | ALS | https://cran.r-project.org/web/packages/rLiDAR/index.html |  |  |
+|  lidR | ALS | https://github.com/Jean-Romain/lidR |  | https://github.com/Jean-Romain/lidR/blob/master/R/lastrees.r | 
+|  itcSegment | ALS | https://cran.r-project.org/web/packages/itcSegment/index.html |  |  |
+|  FUSION | ALS | http://forsys.cfr.washington.edu/fusion/fusionlatest.html |  |  |
+|  Computree | TLS | http://computree.onf.fr/?lang=en |  |  |
+|  3DForest | TLS | http://www.3dforest.eu/ |  |  |
 
 - Visualization
 
