@@ -49,4 +49,4 @@ _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presen
 [Source](https://luxcarta.com/newsletter/archive/3-3/newsletter3-3.html)*
 
 ## Data processing related terms
-**Feature**: Feature is a specific representation of data. Feature can be additional attributes assigned to the original x,y,z dataset, after calculation based on a given neighborhood (for example eigenvalues) or a raster layer consisted statistical derivatives from the point cloud. Different articles named it differently: LiDAR metrics or LiDAR derivatives etc. 
+**Feature**: Feature is a specific representation of data. Feature can be additional attributes assigned to the original x,y,z dataset, after calculation based on a given neighborhood (for example eigenvalues) or a raster layer consisted statistical derivatives from the point cloud. Different articles named it differently: LiDAR metrics or LiDAR variables etc. 
