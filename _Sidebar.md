@@ -14,11 +14,9 @@
 
 [Usage of GRASS GIS](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Usage-of-GRASS-GIS)
 
-[Further useful packages](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Further-useful-packages)
-
 [Visualization](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Visualization)
 
-[Summary](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Summary)
+[Further useful packages](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/wiki/Further-useful-packages)
 
 ## Usage of Python (coming soon)
 
