@@ -1,6 +1,6 @@
 # Handling LiDAR data through existing software solutions
 
-This tutorial is focusing on to get an overview how to derive additional attributes for LiDAR data using already existed software solutions. This can be an input for segmentation/classification tasks within [e-EcoLiDAR](https://riojournal.com/articles.php?id=14939) project.
+This tutorial is focusing on getting an overview on how to derive additional attributes for LiDAR data using already existing software solutions. This can be an input for segmentation/classification tasks within the [e-EcoLiDAR](https://riojournal.com/articles.php?id=14939) project.
 
 # Recommended software list
 - [FugroViewer](https://www.fugro.com/about-fugro/our-expertise/technology/fugroviewer) 
