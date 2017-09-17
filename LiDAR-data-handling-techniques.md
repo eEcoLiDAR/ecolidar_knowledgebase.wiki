@@ -1,4 +1,4 @@
-This section aims to summarize the main LiDAR data handling techniques which commonly used to calculate of the high variety of LiDAR metrics.
+This section aims to summarize the main LiDAR data handling techniques commonly used to calculate the high variety of LiDAR metrics.
 
 ## Schematic grouping of LiDAR data handling techniques
 
@@ -37,7 +37,7 @@ This section aims to summarize the main LiDAR data handling techniques which com
 
 ## Commonly used derivatives
 
-* Descriptive statistics values:
+* Descriptive statistics:
 Minimum, Maximum, Mean, Median, Sum, Number of points, Percentiles, Deciles, Standard Deviation, Variance, Root mean square, Minority, Majority, Skewness, Kurtosis, Coefficient of variation
 
 * Filter criteria:
@@ -45,11 +45,11 @@ Return number, Number of return (first, last, all echoes)
 
 * Feature type: geometric (using only the x,y,z information), radiometric (amplitude, echo width, backscatter cross section, backscattering coefficient, reflectance)
 
-# Point neighborhood based
+# Point neighborhood-based
 
 - Point cloud statistics
 
-One way to calculate (geometric) features are using a defined neighborhood to calculate additional attributes which represent the environment. The searching criteria can be a sphere, limited cylinder or unlimited cylinder. The searching criteria are applied on every single point. Within the searching criteria, it is possible for example to derive descriptive statistics value and assigned to each point. This is a computation intensive task. 
+One way to calculate (geometric) features are using a defined neighborhood to calculate additional attributes which represent the environment. The search criteria can be a sphere, limited cylinder or unlimited cylinder. The searching criteria are applied on every single point. Within the searching criteria, it is possible for example to derive descriptive statistics value and assigned to each point. This is a computation intensive task. 
 
 ![](https://github.com/eEcoLiDAR/existed_softwaresolutions/blob/master/Figures/Screenshot%20from%202017-09-04%2015-27-50.png)
 
@@ -69,11 +69,11 @@ In the case of cell-based features, the statistical value is derived from a grid
 
 - Subset of cells
 
-Within the defined cells the features can be calculated assigned o different height layers  (vertical distribution o the point cloud) or can be calculated for voxels which determine the features within equal 3D cubes.
+Within the defined cells the features can be calculated assigned to different height layers (vertical distribution of the point cloud) or can be calculated for voxels which determine the features within equal 3D cubes.
 
 ![](https://github.com/eEcoLiDAR/existed_softwaresolutions/blob/master/Figures/Screenshot%20from%202017-09-04%2016-19-02.png)  
 
 ## Interpolation based
 
-This methodology is commonly used for deriving DTM and DSM. With the interpolation, the empty cells are interpolated based on the neighbors' value. For the interpolation, two main methodologies exist the grid-based and TIN based.The TIN based approach using every existed point to define the triangles. A grid-based approach can be defined various interpolation technique which known from geostatistics (nearest neighbor, IDW, kriging, etc.).  
+This methodology is commonly used for deriving DTM and DSM. With the interpolation, the empty cells are interpolated based on the neighbors' value. For the interpolation, two main methodologies exist the grid-based and TIN based.The TIN based approach using every existed point to define the triangles. A grid-based approach can be defined various interpolation technique which known from geostatistics methods (nearest neighbor, IDW, kriging, etc.).  
 
