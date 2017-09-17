@@ -2,7 +2,7 @@
 
 This tutorial is focusing on getting an overview on how to derive additional attributes for LiDAR data using already existing software solutions. This can be an input for segmentation/classification tasks within the [e-EcoLiDAR](https://riojournal.com/articles.php?id=14939) project.
 
-# Recommended software list
+# List of recommended software
 - [FugroViewer](https://www.fugro.com/about-fugro/our-expertise/technology/fugroviewer) 
 - [Cloud Compare](http://www.cloudcompare.org/) 
 - [OPALS](http://geo.tuwien.ac.at/opals/html/usr_install.html) – you should register on the download page and download opals_2.2.0_win64.exe and opals_2.2.0._win_PythonAddons.exe. After you downloaded it you should extract into a directory (firstly run the *win64.exe than *PythonAddons.exe). 
