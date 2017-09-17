@@ -1,6 +1,4 @@
-[OPALS (Orientation and Processing of Airborne Laser Scanning Data)](http://geo.tuwien.ac.at/opals/html/index.html) is a modular based C++ software for general point cloud processing. OPALS data manager is capable of processing national-wide datasets save point cloud related metrics along with the cell, raster based approaches. This software tool to handling both raster and vector data representations. Currently, it is capable of calculating LiDAR derivatives however not included segmentation or classification (currently that is the main developing direction) and visualization modules. After the data processing, you can handle your data in a selected GIS software or Python for further analysis.
-
-In the case, of OPALS is not free to use (just under 1 million points) and it has a well-documented manual I will just highlight the modules which can be interesting for our project and summarize what kind of features can be derived using OPALS. OPALS can be used both from the command line (batch) (similar to LAStools) or from Python. 
+[OPALS (Orientation and Processing of Airborne Laser Scanning Data)](http://geo.tuwien.ac.at/opals/html/index.html) is a modular based C++ software for general point cloud processing. OPALS data manager is capable of processing national-wide datasets, save point cloud related metrics along with the cell, raster based approaches. This software tool can handle both raster and vector data representations. Currently, it is capable of calculating LiDAR derivatives however modules are not included segmentation or classification (currently that is the main developing direction) and visualization modules. After the data processing, you can handle your data in a selected GIS software or Python for further analysis.
 
 # Main functions
 
@@ -18,13 +16,13 @@ In the case, of OPALS is not free to use (just under 1 million points) and it ha
 
 ## Feature Calculation possibilities
 
-* Point cloud based ([Normal vector + eigenvalues calculation](http://geo.tuwien.ac.at/opals/html/ModuleNormals.html), [EchoRatio](http://geo.tuwien.ac.at/opals/html/ModuleEchoRatio.html), [Point Statistics](http://geo.tuwien.ac.at/opals/html/ModulePointStats.html) in based on different criteria (sphere, cylinder, etc.)) + [module](http://geo.tuwien.ac.at/opals/html/ModuleAddInfo.html) which able to handle user defined calculations
+* Point cloud based ([Normal vector + eigenvalues calculation](http://geo.tuwien.ac.at/opals/html/ModuleNormals.html), [EchoRatio](http://geo.tuwien.ac.at/opals/html/ModuleEchoRatio.html), [Point Statistics](http://geo.tuwien.ac.at/opals/html/ModulePointStats.html) is based on different criteria (sphere, cylinder, etc.)) + [module](http://geo.tuwien.ac.at/opals/html/ModuleAddInfo.html) which is able to handle user defined calculations
 
 * [Cell based](http://geo.tuwien.ac.at/opals/html/ModuleCell.html) (statistical descriptor within cells)
 
 * [Interpolation based](http://geo.tuwien.ac.at/opals/html/ModuleGrid.html) (gridding and grid related features like slope, aspect, sigma)
 
-* Basic imagery processing opportunities (edge detection, morphological, smoothing, openness, user defined calculations, masking)
+* Basic imagery processing opportunities (edge detection, morphological, smoothing, openness, user-defined calculations, masking)
 
 ## Small OPALS practical exercises
 
