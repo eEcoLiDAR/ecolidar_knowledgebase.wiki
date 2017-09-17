@@ -30,6 +30,6 @@
 
 2.) Calculate cells based features! (opalsCell)
 
-3.) Derive DTM and slope, aspect, openness related to the DTM, DSM, nDSM  and slope, aspect, oppenness related to the DTM! (opalsRobFilter, opalsGrid,opalsAlgebra)
+3.) Derive DTM and slope, aspect, openness related to the DTM, DSM, nDSM  and slope, aspect, openness related to the DTM! (opalsRobFilter, opalsGrid,opalsAlgebra)
 
 4.) Data quality and georeferencing task (opalsQuality and opalsGeoref via python)
