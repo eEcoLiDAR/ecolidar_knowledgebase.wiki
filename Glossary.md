@@ -17,7 +17,7 @@ _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presen
 
 **Discrete Echo LiDAR**: This echo registration technique is more commonly used during the national-wide ALS campaign. In this case, the waveform is processed onboard and each peak saved as each return (along with intensity). This measurement technique produces mostly 4 number of returns. 
 
-**Full Wave Form (FWF) LiDAR**: Recording the entire return signal using a sampling interval of ~1ns. This measurement technique allows to analyze the waveform directly and during a Gaussian decomposition process adding extra attributes regarding each echo: (Intensity), Range, Echo width. This measurement technique is producing up to 15 echoes (!) very useful attribute for vegetation structure analysis. 
+**Full Wave Form (FWF) LiDAR**: Recording the entire return signal using a sampling interval of ~1ns. This measurement technique allows analyzing the waveform directly and during a Gaussian decomposition process adding extra attributes regarding each echo: (Intensity), Range, Echo width. This measurement technique is producing up to 15 echoes (!) very useful attribute for vegetation structure analysis. 
 
 ![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-16%2019-38-26.png)
 
@@ -27,7 +27,7 @@ _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presen
 
 **Pulse Repetition Rate** or **Pulse Repetition Frequency**: number of emitted pulses per second (typical values in ALS: 10 – 400 kHz)
 
-**Footprint**: "Illuminated area(s) of the divergence of the laser beam." [OPALS Glossary](http://geo.tuwien.ac.at/opals/html/ref_glossary.html). It exists small-footprint and large footprint laser scanning. 
+**Footprint**: "Illuminated area(s) of the divergence of the laser beam." [OPALS Glossary](http://geo.tuwien.ac.at/opals/html/ref_glossary.html). Small-footprint and large footprint laser scanning exist. 
 
 **Beam divergence**: "(Whole) Angle of the widening of the laser beam. Due to the typically varying energy distribution within the laser beam, the angle is limited to the region where the energy decrease from the maximum follows the ratio of 1/e^2."[OPALS Glossary](http://geo.tuwien.ac.at/opals/html/ref_glossary.html)
 
