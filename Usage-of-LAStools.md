@@ -34,7 +34,7 @@ Lastly, LAStools support to get information about your data using [lasinfo](http
 
 * Used LAStools modules: [lasground_new](), [lasheight](), [lasclassify]()
 
-The input is an unclassified point cloud. Firstly we should use lasground function to classify the data into the ground and non-ground points. LAStools is using [Axelsson DTM generation algorithm](http://www.isprs.org/proceedings/XXXIII/congress/part4/111_XXXIII-part4.pdf) to do that. After that, with lasheight the DTM is subtracted from the point cloud and with this, every point gets a normalized height from the ground. In the end, lasclassify module classifies the point cloud into building and vegetation.  
+The input is an unclassified point cloud. Firstly you should use lasground function to classify the data into the ground and non-ground points. LAStools is using [Axelsson DTM generation algorithm](http://www.isprs.org/proceedings/XXXIII/congress/part4/111_XXXIII-part4.pdf) to do that. After that, with lasheight the DTM is subtracted from the point cloud and with this, every point gets a normalized height attribute from the ground. In the end, lasclassify module classifies the point cloud into building and vegetation.  
 
 * An easy example script how to use it: %filename% should be replaced with your las/laz file
 ```
