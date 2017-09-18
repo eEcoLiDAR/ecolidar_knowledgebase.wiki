@@ -8,7 +8,7 @@ LAStools can also be used under Linux with [wine](https://www.winehq.org/). In t
 
 ## LiDAR preparation: quality check!
 
-Normally the first steps before start working with a new dataset check the quality (georeferencing errors: the different strips fit together or not). LAS file normally is containing the attributes of Point Source ID if something seems to be wrong (roofs are not fit together during visualization) the data should be separated based on this attribute and check the quality of the data. Georeferencing errors check should be made on human-made objects because the small differences between trees in overlapped areas is a normal effect (for example because of the wind).  
+Normally the first steps before starting to work with a new dataset is to check the quality (georeferencing; whether the different strips fit together or not). A LAS file normally contains the attributes of the Point Source ID. If something seems to be wrong (roofs do not fit together during visualization) the data should be separated based on this attribute and the correctness of georeferencing should be checked on human-made objects. The small differences between trees in overlapping areas is a normal effect (for example because of the wind).  
 
 ![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-18%2010-20-00.png)
 Visualization of the georeferencing problem (source: [Pfeifer et al., 2014](http://www.sciencedirect.com/science/article/pii/S0198971513001051?via%3Dihub))
