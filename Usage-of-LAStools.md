@@ -8,13 +8,12 @@ LAStools can also be used under Linux with [wine](https://www.winehq.org/). In t
 
 ## LiDAR preparation: quality check!
 
-Normally the first steps before start working with a new dataset check the quality (georeferencing errors, the different strips fit together or not). LAS file normally is containing the attributes of Point Source ID if something seems to be wrong (roofs are not fit together during visualization) the data should be separated based on this attribute and check the quality of the data. 
+Normally the first steps before start working with a new dataset check the quality (georeferencing errors: the different strips fit together or not). LAS file normally is containing the attributes of Point Source ID if something seems to be wrong (roofs are not fit together during visualization) the data should be separated based on this attribute and check the quality of the data. Georeferencing errors check should be made on human-made objects because the small differences between trees in overlapped areas is a normal effect (for example because of the wind).  
 
 ![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-18%2010-20-00.png)
 Visualization of the georeferencing problem (source: [Pfeifer et al., 2014](http://www.sciencedirect.com/science/article/pii/S0198971513001051?via%3Dihub))
 
-LAStools modules:
-*[lasoverlap](https://rapidlasso.com/lastools/lasoverlap/): checks the overlapped areas and the differences between them
+* LAStools module: [lasoverlap](https://rapidlasso.com/lastools/lasoverlap/): checks the overlapped areas and the differences between them
 
 [LAStools quality check step-by-step tutorial](https://rapidlasso.com/2013/04/20/tutorial-quality-checking/)
 
@@ -22,11 +21,14 @@ If the data quality is not satisfied and you have ground control points you can 
 
 ## LiDAR preparation: tiling, get info about the las files!
 
-If the data is too large to handle with your computer should be tiled before further data processing step. 
+If the data is too large to handle with your computer should be tiled into rectangles before further data processing steps. 
+* LAStools module: [lastile](https://rapidlasso.com/lastools/lastile/)
 
-Another solution just filters out the area of interest (within defined polygon etc.) it is supported in every module within LAStools.
+Another solution just filters out the area of interest. It is supported in every module within LAStools (Filter points based on their coordinates section in README.txt files of each module).
 
-Step-by-step tutorial about how to check the LiDAR data quality is available  
+Lastly, LAStools support to get information about your data using [lasinfo](https://rapidlasso.com/lastools/lasinfo/). Adding parametrization of -compute_density you also get information about the average point density. 
+
+[LAStools tiling and prepares step-by-step tutorial](https://rapidlasso.com/2013/10/13/tutorial-lidar-preparation/)
 
 ## Classify your point cloud into ground, vegetation, and buildings!
 
