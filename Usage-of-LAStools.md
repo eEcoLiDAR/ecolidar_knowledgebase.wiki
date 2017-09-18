@@ -58,7 +58,7 @@ DTM should be created using only ground points.
 
 * Used LAStools module: [lascanopy](https://rapidlasso.com/lastools/lascanopy/) 
 
-LAStools is able to derive the most commonly used LiDAR metrics both within grid cells and determined objects (polygons), and many more options (circles: points with defined radius). It is working for normalized point cloud (DTM already substarcted - lasheight module). And some of the metrics is computed with a -height_cutoff parameter (points above 1.37 m is included in the calcuation). All metrics can be calculated for intensity attribute.
+LAStools is able to derive the most commonly used LiDAR metrics both within grid cells and determined objects (polygons), and many more options (circles: points with defined radius). It is working for normalized point cloud (DTM already substarcted - lasheight module). And some of the metrics is computed with a -height_cutoff parameter (points above 1.37 m is included in the calculation). All metrics can be calculated for intensity attribute.
 
 Supported metrics: height percentiles, bincentiles, min, max, average, standard deviation, skewness, kurtosis, average square height, canopy cover and canopy density. Further option is to calculate features within defined height layers.
 
