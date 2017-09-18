@@ -15,9 +15,9 @@ Visualization of the georeferencing problem (source: [Pfeifer et al., 2014](http
 
 * LAStools module: [lasoverlap](https://rapidlasso.com/lastools/lasoverlap/): checks the overlapped areas and the differences between them
 
-[LAStools quality check step-by-step tutorial](https://rapidlasso.com/2013/04/20/tutorial-quality-checking/)
-
 If the data quality is not satisfied and you have ground control points you can use [lascontrol](https://rapidlasso.com/lastools/lascontrol/) to correct it. If you do not have field measured ground you can use [Cloud Compare alignment and registration modules](http://www.cloudcompare.org/doc/wiki/index.php?title=Alignment_and_Registration) to define a transformation matrix and applied on the dataset. 
+
+[LAStools quality check step-by-step tutorial](https://rapidlasso.com/2013/04/20/tutorial-quality-checking/)
 
 ## LiDAR preparation: tiling, get info about the las files!
 
