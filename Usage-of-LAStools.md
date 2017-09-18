@@ -13,7 +13,7 @@ Normally the first steps before start working with a new dataset check the quali
 ![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-18%2010-20-00.png)
 Visualization of the georeferencing problem (source: [Pfeifer et al., 2014](http://www.sciencedirect.com/science/article/pii/S0198971513001051?via%3Dihub))
 
-* LAStools module: [lasoverlap](https://rapidlasso.com/lastools/lasoverlap/): checks the overlapped areas and the differences between them
+* Used LAStools module: [lasoverlap](https://rapidlasso.com/lastools/lasoverlap/): checks the overlapped areas and the differences between them
 
 If the data quality is not satisfied and you have ground control points you can use [lascontrol](https://rapidlasso.com/lastools/lascontrol/) to correct it. If you do not have field measured ground you can use [Cloud Compare alignment and registration modules](http://www.cloudcompare.org/doc/wiki/index.php?title=Alignment_and_Registration) to define a transformation matrix and applied on the dataset. 
 
@@ -22,7 +22,7 @@ If the data quality is not satisfied and you have ground control points you can 
 ## LiDAR preparation: tiling, get info about the las files!
 
 If the data is too large to handle with your computer should be tiled into rectangles before further data processing steps. 
-* LAStools module: [lastile](https://rapidlasso.com/lastools/lastile/)
+* Used LAStools module: [lastile](https://rapidlasso.com/lastools/lastile/)
 
 Another solution just filters out the area of interest. It is supported in every module within LAStools (Filter points based on their coordinates section in README.txt files of each module).
 
@@ -32,6 +32,16 @@ Lastly, LAStools support to get information about your data using [lasinfo](http
 
 ## Classify your point cloud into ground, vegetation, and buildings!
 
+* Used LAStools modules: [lasground_new](), [lasheight](), [lasclassify]()
+
+The input is an unclassified point cloud. Firstly we should use lasground function to classify the data into the ground and non-ground points. LAStools is using [Axelsson DTM generation algorithm](http://www.isprs.org/proceedings/XXXIII/congress/part4/111_XXXIII-part4.pdf) to do that. After that, with lasheight the DTM is subtracted from the point cloud and with this, every point gets a normalized height from the ground. In the end, lasclassify module classifies the point cloud into building and vegetation.  
+
+* An easy example script how to use it: %filename% should be replaced with your las/laz file
+```
+lasground_new -i %filename%.las -o %filename%_ground.las
+lasheight -i %filename%_ground.las -o %filename%_ground_height.las
+lasclassify -i %filename%_ground_height.las -o %filename%_ground_height_classify.las
+```
 ## Create DTM,DSM and nDSM!
 
 ## Derive canopy related features!
