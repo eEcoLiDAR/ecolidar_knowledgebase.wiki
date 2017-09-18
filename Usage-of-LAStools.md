@@ -13,5 +13,3 @@ LAStools can also be used under Linux with [wine](https://www.winehq.org/). In t
 ## Create DTM,DSM and nDSM!
 
 ## Derive canopy related features!
-
-## Check your data quality!
