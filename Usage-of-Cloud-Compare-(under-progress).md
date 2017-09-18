@@ -1,0 +1,3 @@
+... coming soon ...
+
+Until then: [Cloud Compare Wiki](http://www.cloudcompare.org/doc/wiki/index.php?title=Main_Page), [Cloud Compare from command line](http://www.cloudcompare.org/doc/wiki/index.php?title=Command_line_mode)
