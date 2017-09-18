@@ -42,6 +42,18 @@ lasground_new -i %filename%.las -o %filename%_ground.las
 lasheight -i %filename%_ground.las -o %filename%_ground_height.las
 lasclassify -i %filename%_ground_height.las -o %filename%_ground_height_classify.las
 ```
-## Create DTM,DSM and nDSM!
+## Create DSM and DTM!
 
-## Derive canopy related features!
+* Used LAStools module: [las2dem](https://rapidlasso.com/lastools/las2dem/) 
+
+To create a DSM you should use the highes elevation from all points falling into each grid cells. LAStools offer a -spike_free parametrization option which help to allow to include artefacts (like points reflected from birds) during the DSM generation.
+
+[DSM generation step-by-step manual](https://rapidlasso.com/2016/02/03/generating-spike-free-digital-surface-models-from-lidar/)
+
+DTM should be created using only ground points. [DTM step-by-step manual](https://rapidlasso.com/2013/10/20/tutorial-derivative-production/)
+
+## Derive LiDAR vegetation metrics!
+
+* Used LAStools module: [lascanopy](https://rapidlasso.com/lastools/lascanopy/) 
+
+LAStools is able to derive the most commonly used LiDAR metrics both within grid cells or determined objects (polygons).  
