@@ -31,7 +31,7 @@ _This section based on [Milutin Milenković (TUWien) NEWFOR summer school presen
 
 **Beam divergence**: "(Whole) Angle of the widening of the laser beam. Due to the typically varying energy distribution within the laser beam, the angle is limited to the region where the energy decrease from the maximum follows the ratio of 1/e^2."[OPALS Glossary](http://geo.tuwien.ac.at/opals/html/ref_glossary.html)
 
-**Point density**: Number of points per area (mostly m2). This is a general information about the LiDAR data quality. Average point density is depending on flight height (altitude) (h [m]), flying speed (v [m/s]), effective pulse frequency [Hz], Scan opening angle [deg]. 
+**Point density**: Number of points per area (mostly m2). This is a general information about the LiDAR data quality. Average point density is depending on flight height (altitude) (h [m]), flying speed (v [m/s]), effective pulse frequency [Hz], Scan opening angle [deg]. So it can be calculated like this: average point density= # points per second/area per second=PRF/swathwidth*v=PRF/2*h*v*tan(alpha/2).
 
 ![](https://github.com/eEcoLiDAR/ecolidar_knowledgebase/blob/master/Figures/Screenshot%20from%202017-09-16%2020-08-23.png)
 
